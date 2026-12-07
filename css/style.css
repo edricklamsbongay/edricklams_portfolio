@@ -44,6 +44,17 @@ html {
     font-size: 16px;
     background-color: var(--bg-canvas);
     color: var(--ink-primary);
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    #about-portrait-stage .portrait-float-name,
+    #about-portrait-stage .portrait-float-availability {
+        animation: none;
+    }
 }
 
 body {
@@ -549,6 +560,93 @@ body {
     background-color: var(--bg-surface);
     border-radius: 1rem;
     padding: 0.9rem;
+}
+
+#about-portrait-stage::before,
+#about-portrait-stage::after {
+    content: '';
+    position: absolute;
+    z-index: 4;
+    width: 15px;
+    height: 15px;
+    border-color: #c8f169;
+    opacity: 0.78;
+    pointer-events: none;
+}
+
+#about-portrait-stage::before {
+    top: 12px;
+    left: 12px;
+    border-top: 1px solid;
+    border-left: 1px solid;
+}
+
+#about-portrait-stage::after {
+    right: 12px;
+    bottom: 12px;
+    border-right: 1px solid;
+    border-bottom: 1px solid;
+}
+
+.portrait-float-name,
+.portrait-float-availability {
+    position: absolute;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(249, 249, 248, 0.18);
+    color: #f9f9f8;
+    background: rgba(9, 9, 11, 0.78);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    pointer-events: none;
+}
+
+.portrait-float-name {
+    top: 5%;
+    left: 50%;
+    padding: 0.42rem 0.72rem;
+    border-radius: 9999px;
+    font: 600 0.68rem 'Plus Jakarta Sans', sans-serif;
+    white-space: nowrap;
+    animation: portrait-name-float 4.4s ease-in-out infinite;
+}
+
+.portrait-float-availability {
+    right: 0.55rem;
+    bottom: 0.65rem;
+    gap: 0.45rem;
+    padding: 0.48rem 0.68rem;
+    border-radius: 9999px;
+    font: 600 0.58rem 'Plus Jakarta Sans', sans-serif;
+    animation: portrait-tag-float 4.8s 0.45s ease-in-out infinite;
+}
+
+.portrait-float-availability span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #c8f169;
+    box-shadow: 0 0 9px rgba(200, 241, 105, 0.7);
+}
+
+@keyframes portrait-tag-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+@keyframes portrait-name-float {
+    0%, 100% {
+        transform: translate(-50%, 0);
+    }
+    50% {
+        transform: translate(-50%, -4px);
+    }
 }
 
 .metrics-strip {

@@ -29,10 +29,10 @@ const STACK_NODES = [
 const PROJECTS = [
     {
         code: '01',
-        title: 'KINETIC OS',
+        title: 'KAPEHUB',
         cat: 'SPATIAL / WEBGL',
         year: '2026',
-        subtitle: 'Local-First Multiplayer Spatial Canvas & Operating Surface',
+        subtitle: 'UI/UX — Mobile Application',
         thumb: 'assets/thumbnail-proj/project1-thumb.jpg',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KINETIC+OS',
         screenshots: [
@@ -57,14 +57,14 @@ const PROJECTS = [
             { label: 'LIVE OBJECTS', value: '75,000+' },
             { label: 'SYNC LATENCY', value: '12 ms' }
         ],
-        breakdown: 'Architected an instanced WebGL2 spatial viewport backed by an R-tree spatial index and zero-allocation CRDT sync engine. Enables locked 120fps panning, zooming, and collaborative diagramming at massive scale.',
-        stack: ['React', 'TypeScript', 'Three.js', 'Node.js', 'PostgreSQL'],
+        breakdown: '— is a full-featured coffee ordering mobile app built with UI/UX from Figma and converted into SwiftUI. The goal was to design an end-to-end experience from browsing a curated menu to seamlessly placing an order while keeping the interface minimal and elegant. Features include a dashboard menu, a favourites system, cart management, and a smooth animated checkout flow. The design system was built in Figma first, then implemented natively in SwiftUI.',
+        stack: ['SwiftUI', 'UI/UX Design', 'Mobile'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
     {
         code: '02',
-        title: 'MONOLITH STUDIO',
+        title: 'SLEEPWISE MONITORING',
         cat: 'DESIGN INFRA',
         year: '2025',
         subtitle: 'Multi-Brand Design Token Compiler & Headless UI Suite',
@@ -495,6 +495,7 @@ function initMosaicTiles() {
     if (!loupeCanvas) return;
     const w = loupeCanvas.width;
     const h = loupeCanvas.height;
+    const renderScale = Math.min(window.devicePixelRatio || 1, 2);
     const cols = 12;
     const rows = 14;
     const tw = w / cols;
@@ -515,20 +516,40 @@ function initMosaicTiles() {
                 h: th,
                 delay: delayNorm * 1350,
                 duration: 520 + Math.random() * 260,
-                driftX: (Math.random() - 0.35) * 14,
-                driftY: -6 - Math.random() * 12,
+                driftX: (Math.random() - 0.35) * 14 * renderScale,
+                driftY: (-6 - Math.random() * 12) * renderScale,
                 rot: (Math.random() - 0.5) * 0.28
             });
         }
     }
 }
 
-if (aboutFrontImg) {
-    aboutFrontImg.addEventListener('load', () => {
+function resizePortraitCanvas() {
+    if (!loupeCanvas || !aboutPortraitStage) return;
+    const rect = aboutPortraitStage.getBoundingClientRect();
+    const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+    const width = Math.round(rect.width * pixelRatio);
+    const height = Math.round(rect.height * pixelRatio);
+    if (!width || !height) return;
+
+    if (loupeCanvas.width !== width || loupeCanvas.height !== height) {
+        loupeCanvas.width = width;
+        loupeCanvas.height = height;
+    }
+
+    if (aboutFrontImg && aboutFrontImg.complete && aboutFrontImg.naturalWidth) {
         buildFrontCoverBuffer();
         initMosaicTiles();
+    }
+}
+
+if (aboutFrontImg) {
+    aboutFrontImg.addEventListener('load', () => {
+        resizePortraitCanvas();
     });
 }
+resizePortraitCanvas();
+window.addEventListener('resize', resizePortraitCanvas);
 
 function togglePortraitTransition() {
     clearTimeout(portraitDelayTimer);
@@ -581,7 +602,7 @@ function renderXrayLoupePortrait(elapsedSec) {
 
     ctx.clearRect(0, 0, w, h);
 
-    if (!frontCoverBuffer || !mosaicTiles.length) return;
+    if (!frontCoverBuffer || !mosaicTiles.length || !mosaicAnimating) return;
 
     const nowMs = (elapsedSec || performance.now() / 1000) * 1000;
     const dtSinceStart = mosaicTransitionStart ? Math.max(0, nowMs - mosaicTransitionStart) : 99999;
@@ -634,6 +655,9 @@ function renderXrayLoupePortrait(elapsedSec) {
 
     if (mosaicAnimating && !anyStillMoving) {
         mosaicAnimating = false;
+        if (!showingSecondPortrait && aboutFrontImg) {
+            aboutFrontImg.style.opacity = '1';
+        }
     }
 }
 
@@ -672,11 +696,11 @@ function refreshTelemetryClock() {
     const hh = String(mnl.getHours()).padStart(2, '0');
     const mm = String(mnl.getMinutes()).padStart(2, '0');
     const ss = String(mnl.getSeconds()).padStart(2, '0');
-    el.textContent = `MNL / UTC+8 ${hh}:${mm}:${ss}`;
+    el.textContent = `PH / UTC+8 ${hh}:${mm}:${ss}`;
 }
 
 function syncDockActiveState() {
-    const sections = ['about', 'stack', 'work', 'resume'];
+    const sections = ['about', 'stack', 'work', 'resume', 'contact'];
     const scrollMid = window.scrollY + window.innerHeight * 0.42;
     let currentId = '';
     for (const id of sections) {
@@ -1113,7 +1137,7 @@ function renderProjectsIndex() {
         items = items.filter(p => p.cat === activeWorkCat);
         captionEl.textContent = `CATEGORY: ${activeWorkCat} (${items.length})`;
     } else {
-        captionEl.textContent = `SHOWING: ALL 0${items.length} WORKS`;
+        captionEl.textContent = `PROJECT I'VE BUILT`;
     }
 
     listEl.innerHTML = '';
