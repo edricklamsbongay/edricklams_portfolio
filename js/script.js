@@ -68,21 +68,21 @@ const PROJECTS = [
         cat: 'DESIGN INFRA',
         year: '',
         subtitle: 'Web & Mobile — Sleep Monitoring System',
-        thumb: 'assets/project/sleepwise/sleepwise1.png',
+        thumb: 'assets/project/sleepwise/Sleepwise1.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+MONOLITH+STUDIO',
         screenshots: [
             {
-                src: 'assets/project/sleepwise/sleepwise1.png',
+                src: 'assets/project/sleepwise/Sleepwise1.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMPONENT+TOKENS',
                 label: 'Component Tokens'
             },
             {
-                src: 'assets/project/sleepwise/sleepwise2.png',
+                src: 'assets/project/sleepwise/Sleepwise2.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DARK+MODE+MATRIX',
                 label: 'Dark Mode Matrix'
             },
             {
-                src: 'assets/project/sleepwise/sleepwise3.jpg',
+                src: 'assets/project/sleepwise/Sleepwise3.jpg',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ACCESSIBILITY+AUDIT',
                 label: 'Accessibility Audit'
             },
@@ -118,26 +118,26 @@ const PROJECTS = [
         cat: 'SYSTEMS / OS',
         year: '',
         subtitle: 'ISMS AWARENESS CAMPAIGN POSTERS',
-        thumb: 'assets/project/poster/poster1.png',
+        thumb: 'assets/project/poster/Poster1.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+AETHER+ENGINE',
         screenshots: [
             {
-                src: 'assets/project/poster/poster1.png',
+                src: 'assets/project/poster/Poster1.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+FLAMEGRAPH+SCRUBBER',
                 label: 'Flamegraph Scrubber'
             },
             {
-                src: 'assets/project/poster/poster2.png',
+                src: 'assets/project/poster/Poster2.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DISTRIBUTED+TRACE+LOG',
                 label: 'Distributed Trace Log'
             },
             {
-                src: 'assets/project/poster/poster3.jpg',
+                src: 'assets/project/poster/Poster3.jpg',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
                 label: 'P99 Latency Heatmap'
             },
             {
-                src: 'assets/project/poster/poster4.png',
+                src: 'assets/project/poster/Poster4.png',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
                 label: 'P99 Latency Heatmap'
             }
@@ -158,16 +158,16 @@ const PROJECTS = [
         cat: 'UI/UX / MOBILE APPLICATION',
         year: '',
         subtitle: 'UI/UX — Mobile Application',
-        thumb: 'assets/project/library/library.png',
+        thumb: 'assets/project/library/Library.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+NULL+PROTOCOL',
         screenshots: [
             {
-                src: 'assets/project/library/library.png',
+                src: 'assets/project/library/Library.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMMAND+PALETTE+UI',
                 label: 'Command Palette UI'
             },
             {
-                src: 'assets/project/library/library1.png',
+                src: 'assets/project/library/Library1.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+SHA-256+KEY+VAULT',
                 label: 'SHA-256 Key Vault'
             },
