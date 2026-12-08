@@ -1416,11 +1416,35 @@ html.noir .cv-modal-pdf-frame {
 
 .drawer-shot-strip {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 1.3rem) / 3);
+    grid-template-columns: none;
     gap: 0.65rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0.35rem;
+    scrollbar-color: var(--ink-tertiary) var(--hairline);
+    scrollbar-width: thin;
+    scroll-snap-type: x mandatory;
+}
+
+.drawer-shot-strip::-webkit-scrollbar {
+    height: 6px;
+}
+
+.drawer-shot-strip::-webkit-scrollbar-track {
+    background: var(--hairline);
+    border-radius: 999px;
+}
+
+.drawer-shot-strip::-webkit-scrollbar-thumb {
+    background: var(--ink-tertiary);
+    border-radius: 999px;
 }
 
 .drawer-shot-thumb {
+    width: 100%;
+    min-width: 0;
     padding: 0;
     border: 1.5px solid var(--hairline);
     border-radius: 0.55rem;
@@ -1430,6 +1454,7 @@ html.noir .cv-modal-pdf-frame {
     cursor: pointer;
     opacity: 0.72;
     transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    scroll-snap-align: start;
 }
 
 .drawer-shot-thumb:hover {

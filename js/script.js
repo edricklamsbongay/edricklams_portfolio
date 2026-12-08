@@ -31,23 +31,23 @@ const PROJECTS = [
         code: '01',
         title: 'KAPEHUB',
         cat: 'SPATIAL / WEBGL',
-        year: '2026',
+        year: '',
         subtitle: 'UI/UX — Mobile Application',
-        thumb: 'assets/thumbnail-proj/project1-thumb.jpg',
+        thumb: 'assets/project/kapehub/kapehub.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KINETIC+OS',
         screenshots: [
             {
-                src: 'assets/thumbnail-proj/project1-shot1.jpg',
+                src: 'assets/project/kapehub/kapehub.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+SPATIAL+CANVAS+ENGINE',
                 label: 'Spatial Canvas Engine'
             },
             {
-                src: 'assets/thumbnail-proj/project1-shot2.jpg',
+                src: 'assets/project/kapehub/kapehub1.jpg',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+CRDT+MULTIPLAYER+SYNC',
                 label: 'CRDT Multiplayer Sync'
             },
             {
-                src: 'assets/thumbnail-proj/project1-shot3.jpg',
+                src: 'assets/project/kapehub/kapehub2.png',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+120FPS+WEBGL2+PIPELINE',
                 label: '120fps WebGL2 Pipeline'
             }
@@ -66,25 +66,40 @@ const PROJECTS = [
         code: '02',
         title: 'SLEEPWISE MONITORING',
         cat: 'DESIGN INFRA',
-        year: '2025',
-        subtitle: 'Multi-Brand Design Token Compiler & Headless UI Suite',
-        thumb: 'assets/thumbnail-proj/project2-thumb.jpg',
+        year: '',
+        subtitle: 'Web & Mobile — Sleep Monitoring System',
+        thumb: 'assets/project/sleepwise/sleepwise1.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+MONOLITH+STUDIO',
         screenshots: [
             {
-                src: 'assets/thumbnail-proj/project2-shot1.jpg',
+                src: 'assets/project/sleepwise/sleepwise1.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMPONENT+TOKENS',
                 label: 'Component Tokens'
             },
             {
-                src: 'assets/thumbnail-proj/project2-shot2.jpg',
+                src: 'assets/project/sleepwise/sleepwise2.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DARK+MODE+MATRIX',
                 label: 'Dark Mode Matrix'
             },
             {
-                src: 'assets/thumbnail-proj/project2-shot3.jpg',
+                src: 'assets/project/sleepwise/sleepwise3.jpg',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ACCESSIBILITY+AUDIT',
                 label: 'Accessibility Audit'
+            },
+            {
+                src: 'assets/project/sleepwise/Sleepwise4.jpg',
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+DEVICE+ENCLOSURE+DESIGN',
+                label: 'Device Enclosure Design'
+            },
+            {
+                src: 'assets/project/sleepwise/Sleepwise5.jpg',
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=05+%2F%2F+COMPONENT+LAYOUT',
+                label: 'Component Layout'
+            },
+            {
+                src: 'assets/project/sleepwise/Sleepwise6.jpg',
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=06+%2F%2F+MONITORING+PROTOTYPE',
+                label: 'Monitoring Prototype'
             }
         ],
         metrics: [
@@ -92,32 +107,37 @@ const PROJECTS = [
             { label: 'A11Y AUDIT', value: 'WCAG AAA' },
             { label: 'CORE BUNDLE', value: '8.9 KB' }
         ],
-        breakdown: 'Built an AST compiler that transforms Figma Variables into deterministic CSS custom properties, typed React primitives, and automated contrast regression gates across 14 product teams.',
-        stack: ['Next.js', 'TypeScript', 'Tailwind', 'Figma', 'Vercel'],
+        breakdown: '— is a smart sleep tracking system that monitors sleep patterns, heart rate, body movement, and snoring to identify potential sleep irregularities. It provides useful insights into sleeping behavior through a user-friendly interface, helping users better understand their sleep quality and develop healthier sleeping habits.',
+        stack: ['Python', 'Raspberry Pico', 'Javascript', 'CSS'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
     {
         code: '03',
-        title: 'AETHER ENGINE',
+        title: 'SECURITY AWARENESS',
         cat: 'SYSTEMS / OS',
-        year: '2025',
-        subtitle: 'Sub-Second Distributed Trace & Flamegraph Telemetry Console',
-        thumb: 'assets/thumbnail-proj/project3-thumb.jpg',
+        year: '',
+        subtitle: 'ISMS AWARENESS CAMPAIGN POSTERS',
+        thumb: 'assets/project/poster/poster1.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+AETHER+ENGINE',
         screenshots: [
             {
-                src: 'assets/thumbnail-proj/project3-shot1.jpg',
+                src: 'assets/project/poster/poster1.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+FLAMEGRAPH+SCRUBBER',
                 label: 'Flamegraph Scrubber'
             },
             {
-                src: 'assets/thumbnail-proj/project3-shot2.jpg',
+                src: 'assets/project/poster/poster2.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DISTRIBUTED+TRACE+LOG',
                 label: 'Distributed Trace Log'
             },
             {
-                src: 'assets/thumbnail-proj/project3-shot3.jpg',
+                src: 'assets/project/poster/poster3.jpg',
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
+                label: 'P99 Latency Heatmap'
+            },
+            {
+                src: 'assets/project/poster/poster4.png',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
                 label: 'P99 Latency Heatmap'
             }
@@ -127,27 +147,27 @@ const PROJECTS = [
             { label: 'P99 QUERY', value: '24 ms' },
             { label: 'LIGHTHOUSE', value: '100 / 100' }
         ],
-        breakdown: 'Replaced legacy DOM trace trees with a hardware-accelerated Canvas timeline scrubber and partitioned PostgreSQL storage, cutting incident root-cause triage time by 64%.',
-        stack: ['React', 'Node.js', 'PostgreSQL', 'Docker', 'Git'],
+        breakdown: '— A visual communication campaign designed to raise awareness of common cybersecurity threats in an approachable, non-technical way. The work included poster design, social media assets, and informational infographics.',
+        stack: ['Graphics Design', 'Campaign Poster', 'Cybersecurity Awareness'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
     {
         code: '04',
-        title: 'NULL PROTOCOL',
-        cat: 'SYSTEMS / OS',
-        year: '2024',
-        subtitle: 'Zero-Knowledge Cryptographic Key & Edge Policy Terminal',
-        thumb: 'assets/thumbnail-proj/project4-thumb.jpg',
+        title: 'LIBRARY PORTAL',
+        cat: 'UI/UX / MOBILE APPLICATION',
+        year: '',
+        subtitle: 'UI/UX — Mobile Application',
+        thumb: 'assets/project/library/library.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+NULL+PROTOCOL',
         screenshots: [
             {
-                src: 'assets/thumbnail-proj/project4-shot1.jpg',
+                src: 'assets/project/library/library.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMMAND+PALETTE+UI',
                 label: 'Command Palette UI'
             },
             {
-                src: 'assets/thumbnail-proj/project4-shot2.jpg',
+                src: 'assets/project/library/library1.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+SHA-256+KEY+VAULT',
                 label: 'SHA-256 Key Vault'
             },
@@ -162,8 +182,8 @@ const PROJECTS = [
             { label: 'VERIFY OPS', value: '45k/sec' },
             { label: 'UPTIME SLA', value: '99.99%' }
         ],
-        breakdown: 'Designed a keyboard-first command palette and WebCrypto verification interface for distributed infrastructure teams managing ephemeral signing keys across global edge nodes.',
-        stack: ['Next.js', 'TypeScript', 'Vercel', 'Docker', 'VS Code'],
+        breakdown: '— is a digital library management system that enables users to browse book collections, check availability and reservation status, and request book loans with specified borrowing and return dates. It also provides user and admin interfaces to streamline book reservations, borrowing records, and library transactions.',
+        stack: ['Figma', 'UI/UX Design', 'Mobile'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
@@ -171,7 +191,7 @@ const PROJECTS = [
         code: '05',
         title: 'VECTRA CAD',
         cat: 'SPATIAL / WEBGL',
-        year: '2024',
+        year: '',
         subtitle: 'Browser-Native Parametric Industrial Geometry Modeler',
         thumb: 'assets/thumbnail-proj/project5-thumb.jpg',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=05+%2F%2F+VECTRA+CAD',
@@ -198,7 +218,7 @@ const PROJECTS = [
             { label: 'COLD START', value: '410 ms' }
         ],
         breakdown: 'Combined WebAssembly boolean mesh operations with custom GLSL wireframe/studio shaders to bring desktop-grade parametric CAD precision directly into the browser.',
-        stack: ['React', 'Three.js', 'TypeScript', 'Tailwind', 'Git'],
+        stack: ['Figma', 'UI/UX Design', 'Mobile'],
         live: 'https://example.com',
         repo: 'https://github.com'
     }
@@ -206,34 +226,34 @@ const PROJECTS = [
 
 const CAREER_LEDGER = [
     {
-        period: '2025 · 480 HRS INTERNSHIP',
-        role: 'Frontend & UI/UX Developer Intern',
-        org: 'Studio / Tech Solutions',
-        location: 'MANILA · HYBRID',
-        metric: '3 Shipped Modules · 100% Sprint Delivery',
-        summary: 'Collaborated directly with the product engineering team to build responsive web interfaces, reusable UI components, and internal dashboard tools.',
+        period: '2026 · 520 HRS INTERNSHIP',
+        role: 'IT/Web Developer',
+        org: 'MISD DEPT.',
+        location: 'PASAY · F2F',
+        metric: 'Philippines Economic Zone Authority (PEZA)',
+        summary: 'Building digital tools, supporting technology initiatives, and creating clean user-focused digital experiences across the organisation.',
         logs: [
-            'Developed responsive frontend views and modular UI components using React, TypeScript, and Tailwind CSS.',
-            'Assisted in translating Figma wireframes into accessible, pixel-accurate production interfaces.',
-            'Participated in daily stand-ups, Git code reviews, and QA bug triage across live client deliverables.'
+            'Creating and designing a sets of visual graphic poster about ISMS Awareness Campaign.',
+            'Troubleshooting, fixing pc’s, restore point, checking for updates, clearing files, etc.',
+            'Migration, Enhancing and Designing a Website.'
         ],
         photos: [
             {
-                src: 'assets/intern/intern-01.jpg',
+                src: 'assets/intern/peza1.jpg',
                 fallback: 'https://placehold.co/900x560/0d0d10/fafafa?text=01+%2F%2F+DEVELOPMENT+WORKSTATION',
-                title: 'Development Workstation & UI Sprint',
+                title: 'Philippines Economic Zone Authority (PEZA)',
                 desc: 'Building modular frontend components and testing responsive layouts during sprint week.',
-                date: 'WEEK 04 · MANILA'
+                date: 'PASAY'
             },
             {
-                src: 'assets/intern/intern-02.jpg',
+                src: 'assets/intern/peza2.jpg',
                 fallback: 'https://placehold.co/900x560/141418/fafafa?text=02+%2F%2F+DESIGN+SYSTEM+REVIEW',
                 title: 'Design System & Code Review Session',
                 desc: 'Walkthrough of Figma-to-code component architecture with senior mentors.',
                 date: 'WEEK 08 · HYBRID'
             },
             {
-                src: 'assets/intern/intern-03.jpg',
+                src: 'assets/intern/peza3.jpg',
                 fallback: 'https://placehold.co/900x560/09090b/fafafa?text=03+%2F%2F+FINAL+CAPSTONE+DEMO',
                 title: 'Final Internship Demo & Presentation',
                 desc: 'Presenting shipped production modules and performance benchmarks to the engineering team.',
@@ -245,11 +265,11 @@ const CAREER_LEDGER = [
 
 const EDUCATION_JOURNEY = [
     {
-        period: '2014 — 2018',
-        degree: 'B.S. in Computer Science',
-        institution: 'University of the Philippines',
-        location: 'QUEZON CITY · PH',
-        badge: 'MAGNA CUM LAUDE · GWA 1.28',
+        period: '2022 — 2026',
+        degree: 'B.S. in Information Technology',
+        institution: 'Our Lady of Fatima University',
+        location: 'SINGAPORE · SG',
+        badge: 'Valenzuela City',
         summary: 'Specialized in Human-Computer Interaction, Distributed Systems, and Real-Time Computer Graphics.',
         highlights: [
             'Undergraduate Thesis: "Zero-Latency Spatial Graph Rendering via Instanced WebGL2 Shaders" — Awarded Best Computing Thesis.',
@@ -258,11 +278,11 @@ const EDUCATION_JOURNEY = [
         ]
     },
     {
-        period: '2017 · SUMMER FELLOWSHIP',
-        degree: 'Visiting Research Fellow — Interactive Media',
-        institution: 'Singapore University of Technology & Design',
+        period: '2021-2022',
+        degree: 'BS in Architecture',
+        institution: 'Technological Institute of the Philippines',
         location: 'SINGAPORE · SG',
-        badge: 'DESIGN & COMPUTATION LAB',
+        badge: 'Quezon City',
         summary: 'Researched tangible interfaces, algorithmic Swiss typography grids, and low-latency collaborative canvases.',
         highlights: [
             'Co-authored a workshop paper on deterministic UI state machines and micro-interaction physics.',
@@ -270,11 +290,35 @@ const EDUCATION_JOURNEY = [
         ]
     },
     {
-        period: '2010 — 2014',
-        degree: 'Science, Technology & Engineering Track',
-        institution: 'Philippine Science High School',
+        period: '2019 — 2021',
+        degree: 'ABM',
+        institution: 'Lawang Bato Senior High School',
         location: 'QUEZON CITY · PH',
-        badge: 'WITH HIGH HONORS',
+        badge: 'Valenzuela City',
+        summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
+        highlights: [
+            'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
+            'Chief Layout & Systems Editor for the student science publication.'
+        ]
+    },
+    {
+        period: '2015 — 2019',
+        degree: 'Junior High School',
+        institution: 'Lawang Bato High School',
+        location: 'QUEZON CITY · PH',
+        badge: 'Valenzuela City',
+        summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
+        highlights: [
+            'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
+            'Chief Layout & Systems Editor for the student science publication.'
+        ]
+    },
+    {
+        period: '2009 — 2015',
+        degree: 'Elementary School',
+        institution: 'Lawang Bato Elemntary School',
+        location: 'QUEZON CITY · PH',
+        badge: 'Valenzuela City',
         summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
         highlights: [
             'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
@@ -283,11 +327,13 @@ const EDUCATION_JOURNEY = [
     }
 ];
 
+const COLLEGE_CERT_ICON = '<path d="m2 9 10-5 10 5-10 5-10-5z"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5"/><path d="M22 9v6"/>';
+
 const CERT_VAULT = [
     {
         id: 'CISCO-CCNA-2025-9104',
         issuer: 'CISCO',
-        title: 'Cisco Certified Network Associate (CCNA)',
+        title: 'Cisco Certified Support Technician Cybersecurity (CCST)',
         date: 'DEC 2025',
         featured: true,
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
@@ -297,7 +343,7 @@ const CERT_VAULT = [
     {
         id: 'LSS-BB-2025-5521',
         issuer: 'LEAN SIX SIGMA INSTITUTE',
-        title: 'Lean Six Sigma Black Belt Certification',
+        title: 'Lean Six Sigma Green Belt Certification',
         date: 'NOV 2025',
         featured: true,
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
@@ -306,8 +352,8 @@ const CERT_VAULT = [
     },
     {
         id: 'PY-PCPP-2025-3089',
-        issuer: 'PYTHON INSTITUTE',
-        title: 'Certified Professional in Python Programming',
+        issuer: 'CERTIPORT',
+        title: 'Information Technology Specialist - Python (ITS-P)',
         date: 'SEP 2025',
         featured: true,
         icon: '<path d="M12 3c-3 0-3 1.4-3 3v2h6v1H7c-2 0-3 1.3-3 3.5S5 16 7 16h1.5v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.4 0 2.5-1.1 2.5-2.5V6c0-1.6-1.2-3-3-3h-3z"/><circle cx="10.2" cy="5.5" r="0.7"/><path d="M12 21c3 0 3-1.4 3-3v-2H9v-1h8c2 0 3-1.3 3-3.5S19 8 17 8h-1.5v2.2c0-1.6-1.3 2.8-3 2.8h-4C7.1 13 6 14.1 6 15.5V18c0 1.6 1.2 3 3 3h3z"/><circle cx="13.8" cy="18.5" r="0.7"/>',
@@ -317,7 +363,7 @@ const CERT_VAULT = [
     {
         id: 'CISCO-CYBER-2025-7412',
         issuer: 'CISCO',
-        title: 'Cisco Certified CyberOps Associate',
+        title: 'Cisco: Introduction to Cybersecurity',
         date: 'AUG 2025',
         featured: true,
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
@@ -327,7 +373,7 @@ const CERT_VAULT = [
     {
         id: 'LSS-GB-2025-1108',
         issuer: 'LEAN SIX SIGMA INSTITUTE',
-        title: 'Lean Six Sigma Green Belt Certification',
+        title: 'Lean Six Sigma Yellow Belt Certification',
         date: 'JUN 2025',
         featured: true,
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
@@ -336,8 +382,8 @@ const CERT_VAULT = [
     },
     {
         id: 'NET-ENG-2025-4490',
-        issuer: 'COMPTIA NETWORK+',
-        title: 'Enterprise Networking & Infrastructure Specialist',
+        issuer: 'CERTIPORT',
+        title: 'IT Information Technology Specialist: Networking',
         date: 'MAY 2025',
         featured: true,
         icon: '<circle cx="12" cy="5.5" r="2.2"/><circle cx="5.5" cy="18" r="2.2"/><circle cx="18.5" cy="18" r="2.2"/><path d="M12 7.7v4.3M12 12l-5.2 4.3M12 12l5.2 4.3"/>',
@@ -347,7 +393,7 @@ const CERT_VAULT = [
     {
         id: 'CISCO-DEVNET-2024-8823',
         issuer: 'CISCO',
-        title: 'Cisco Certified DevNet Associate',
+        title: 'Cisco: Networking Devices and Initial Configuration',
         date: 'OCT 2024',
         featured: true,
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
@@ -357,7 +403,7 @@ const CERT_VAULT = [
     {
         id: 'LSS-YB-2024-6172',
         issuer: 'LEAN SIX SIGMA INSTITUTE',
-        title: 'Lean Six Sigma Yellow Belt Certification',
+        title: 'Lean Six Sigma White Belt Certification',
         date: 'AUG 2024',
         featured: true,
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
@@ -366,8 +412,8 @@ const CERT_VAULT = [
     },
     {
         id: 'CISCO-NETACAD-2024-3319',
-        issuer: 'CISCO NETWORKING ACADEMY',
-        title: 'Cisco Switching, Routing & Wireless Essentials',
+        issuer: 'CISCO',
+        title: 'Cisco: Networking Devices and Basic Configuration',
         date: 'JUL 2024',
         featured: false,
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
@@ -376,8 +422,8 @@ const CERT_VAULT = [
     },
     {
         id: 'GOOG-GENAI-2025-1108',
-        issuer: 'GOOGLE CLOUD',
-        title: 'Generative AI Leader Certification',
+        issuer: 'OLFU-CCS',
+        title: 'Al Imperatives and Risk, Quantum Computing, and Automated Business and Multimedia Augmentation',
         date: 'APR 2025',
         featured: false,
         icon: '<path d="M19.5 12.2c0-.6-.1-1.1-.2-1.7H12v3.3h4.2c-.2 1-.8 1.9-1.7 2.5v2.1h2.7c1.6-1.5 2.3-3.6 2.3-6.2z"/><path d="M12 20c2.3 0 4.2-.8 5.6-2.1l-2.7-2.1c-.8.5-1.7.8-2.9.8-2.2 0-4.1-1.5-4.8-3.5H4.4v2.2C5.8 18.1 8.7 20 12 20z"/><path d="M7.2 13.1c-.2-.5-.3-1.1-.3-1.6s.1-1.1.3-1.6V7.7H4.4C3.8 8.9 3.5 10.4 3.5 12s.3 3.1.9 4.3l2.8-2.2z"/><path d="M12 6.8c1.2 0 2.4.4 3.2 1.3l2.4-2.4C16.2 4.3 14.3 3.5 12 3.5c-3.3 0-6.2 1.9-7.6 4.7l2.8 2.2c.7-2 2.6-3.6 4.8-3.6z"/>',
@@ -386,8 +432,8 @@ const CERT_VAULT = [
     },
     {
         id: 'AWS-SAP-2024-7745',
-        issuer: 'AMAZON WEB SERVICES',
-        title: 'AWS Certified Solutions Architect — Professional',
+        issuer: 'OLFU-CCS',
+        title: 'Al Trust, Risk and Security Management and Sustainable Technology',
         date: 'AUG 2024',
         featured: false,
         icon: '<path d="M4 15.5c4.5 3 11.5 3 16 0"/><path d="M18.5 13.5l2 1.8-1.5 2.2"/><path d="M7.5 11V7.5l4.5-2.5 4.5 2.5V11"/>',
@@ -396,8 +442,8 @@ const CERT_VAULT = [
     },
     {
         id: 'FIGMA-DS-2024-5109',
-        issuer: 'FIGMA',
-        title: 'Enterprise Design Systems & Variables Architect',
+        issuer: 'OLFU-CCS',
+        title: 'Improving Communication Skills and Learning Artificial Intelligence',
         date: 'JUN 2024',
         featured: false,
         icon: '<path d="M9.5 3.5h2.5v5H9.5a2.5 2.5 0 0 1 0-5zM12 3.5h2.5a2.5 2.5 0 0 1 0 5H12v-5zM9.5 8.5H12v5H9.5a2.5 2.5 0 0 1 0-5zM14.5 8.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9.5 13.5H12V16a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 2.5-2.5z"/>',
@@ -406,8 +452,8 @@ const CERT_VAULT = [
     },
     {
         id: 'MS-DP900-2024-9930',
-        issuer: 'MICROSOFT',
-        title: 'Azure & SQL Server Data Engineering Associate',
+        issuer: 'OLFU-CCS',
+        title: 'Unlocking Potential: AI Risk Management and Cloud Platforms',
         date: 'MAR 2024',
         featured: false,
         icon: '<rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/>',
@@ -416,8 +462,8 @@ const CERT_VAULT = [
     },
     {
         id: 'APPLE-SWIFT-2023-6204',
-        issuer: 'APPLE DEVELOPER',
-        title: 'SwiftUI Spatial & Cross-Platform App Architecture',
+        issuer: 'OLFU-CCS',
+        title: 'Empowering Industries: Sustainable And Industry Cloud Platforms',
         date: 'DEC 2023',
         featured: false,
         icon: '<rect x="5" y="3.5" width="14" height="17" rx="3"/><path d="M10 17.5h4"/>',
@@ -426,8 +472,8 @@ const CERT_VAULT = [
     },
     {
         id: 'GOOGLE-UX-2023-4187',
-        issuer: 'GOOGLE',
-        title: 'Google UX Design & Human-Computer Interaction',
+        issuer: 'OLFU-CCS',
+        title: 'Empowering Industries: Sustainable And Industry Cloud Platforms',
         date: 'AUG 2023',
         featured: false,
         icon: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8.5 9.5v10"/>',
@@ -1420,7 +1466,7 @@ function renderCareerLedger() {
             const galleryHtml = item.photos && item.photos.length ? `
                 <div style="margin-top: 1.15rem; padding-top: 0.95rem; border-top: 1px solid var(--hairline);">
                     <div style="display: flex; justify-content: space-between; align-items: center;" class="font-mono">
-                        <span style="font-size: 0.63rem; color: var(--ink-tertiary);">FIELD DOCUMENTATION [0${item.photos.length}]</span>
+                        <span style="font-size: 0.63rem; color: var(--ink-tertiary);">DOCUMENTATION </span>
                         <span style="font-size: 0.61rem; color: var(--ink-tertiary);">CLICK TO VIEW ⤢</span>
                     </div>
 
@@ -1520,7 +1566,7 @@ function openCertArchiveDrawer() {
     listEl.innerHTML = CERT_VAULT.map((cert, idx) => `
         <article class="vault-card" data-cert-archive-idx="${idx}">
             <div class="vault-badge-box">
-                <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${cert.icon}</svg>
+                <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${cert.featured || cert.id === 'CISCO-NETACAD-2024-3319' ? cert.icon : COLLEGE_CERT_ICON}</svg>
             </div>
             <div>
                 <h3 style="font-size: 1.08rem; font-weight: 700; line-height: 1.32;">${cert.title}</h3>
@@ -1562,11 +1608,11 @@ function renderVaultCards() {
     const formattedFeatured = String(featuredCerts.length).padStart(2, '0');
     const formattedTotal = String(CERT_VAULT.length).padStart(2, '0');
     if (captionEl) {
-        captionEl.textContent = `SHOWING ${formattedFeatured} FEATURED OF ${formattedTotal} VERIFIED CERTIFICATES`;
+        captionEl.textContent = `MY CERTIFICATES...`;
     }
     if (viewMoreBtn) {
         const labelSpan = viewMoreBtn.querySelector('span');
-        if (labelSpan) labelSpan.textContent = `VIEW MORE CERTIFICATES [${formattedTotal}]`;
+        if (labelSpan) labelSpan.textContent = `VIEW MORE`;
     }
 
     grid.innerHTML = featuredCerts.map((cert) => {
