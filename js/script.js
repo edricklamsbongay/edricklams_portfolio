@@ -73,7 +73,7 @@ const PROJECTS = [
         screenshots: [
             {
                 src: 'assets/project/sleepwise/sleepwise1.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMPONENT+TOKENS',
+                fallback: 'assets/project/sleepwise/sleepwise1.png',
                 label: 'Component Tokens'
             },
             {
