@@ -158,16 +158,16 @@ const PROJECTS = [
         cat: 'UI/UX / MOBILE APPLICATION',
         year: '',
         subtitle: 'UI/UX — Mobile Application',
-        thumb: 'assets/project/library/Library.png',
+        thumb: 'assets/project/library/library.png',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+NULL+PROTOCOL',
         screenshots: [
             {
-                src: 'assets/project/library/Library.png',
+                src: 'assets/project/library/library.png',
                 fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMMAND+PALETTE+UI',
                 label: 'Command Palette UI'
             },
             {
-                src: 'assets/project/library/Library1.png',
+                src: 'assets/project/library/library1.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+SHA-256+KEY+VAULT',
                 label: 'SHA-256 Key Vault'
             },
