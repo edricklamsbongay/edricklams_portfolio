@@ -69,7 +69,6 @@ const PROJECTS = [
         year: '2025',
         subtitle: 'Web & Mobile — Sleep Monitoring System',
         thumb: 'assets/project/sleepwise/Sleepwise1.png',
-<<<<<<< HEAD
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+SLEEPWISE+MONITORING',
         screenshots: [
             {
@@ -86,24 +85,6 @@ const PROJECTS = [
                 src: 'assets/project/sleepwise/Sleepwise3.jpg',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+SNORE+%26+MOTION+LOG',
                 label: 'Snore & Motion Log'
-=======
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+MONOLITH+STUDIO',
-        screenshots: [
-            {
-                src: 'assets/project/sleepwise/Sleepwise1.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMPONENT+TOKENS',
-                label: 'Component Tokens'
-            },
-            {
-                src: 'assets/project/sleepwise/Sleepwise2.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DARK+MODE+MATRIX',
-                label: 'Dark Mode Matrix'
-            },
-            {
-                src: 'assets/project/sleepwise/Sleepwise3.jpg',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ACCESSIBILITY+AUDIT',
-                label: 'Accessibility Audit'
->>>>>>> b7049c39e5e65fc6ee7b3ff210b3cb50ff3e7061
             },
             {
                 src: 'assets/project/sleepwise/Sleepwise4.jpg',
@@ -138,7 +119,6 @@ const PROJECTS = [
         year: '2026',
         subtitle: 'ISMS AWARENESS CAMPAIGN POSTERS',
         thumb: 'assets/project/poster/Poster1.png',
-<<<<<<< HEAD
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+ISMS+SECURITY+CAMPAIGN',
         screenshots: [
             {
@@ -160,29 +140,6 @@ const PROJECTS = [
                 src: 'assets/project/poster/Poster4.png',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=04+%2F%2F+SOCIAL+MEDIA+CAMPAIGN',
                 label: 'Social Media Campaign'
-=======
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+AETHER+ENGINE',
-        screenshots: [
-            {
-                src: 'assets/project/poster/Poster1.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+FLAMEGRAPH+SCRUBBER',
-                label: 'Flamegraph Scrubber'
-            },
-            {
-                src: 'assets/project/poster/Poster2.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DISTRIBUTED+TRACE+LOG',
-                label: 'Distributed Trace Log'
-            },
-            {
-                src: 'assets/project/poster/Poster3.jpg',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
-                label: 'P99 Latency Heatmap'
-            },
-            {
-                src: 'assets/project/poster/Poster4.png',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
-                label: 'P99 Latency Heatmap'
->>>>>>> b7049c39e5e65fc6ee7b3ff210b3cb50ff3e7061
             }
         ],
         metrics: [
@@ -198,7 +155,6 @@ const PROJECTS = [
     {
         code: '04',
         title: 'LIBRARY PORTAL',
-<<<<<<< HEAD
         cat: 'SYSTEMS / OS',
         year: '2024',
         subtitle: 'UI/UX — Mobile & Web Application',
@@ -214,23 +170,6 @@ const PROJECTS = [
                 src: 'assets/project/library/Library1.png',
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+RESERVATION+FLOW',
                 label: 'Reservation Flow'
-=======
-        cat: 'UI/UX / MOBILE APPLICATION',
-        year: '',
-        subtitle: 'UI/UX — Mobile Application',
-        thumb: 'assets/project/library/Library.png',
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+NULL+PROTOCOL',
-        screenshots: [
-            {
-                src: 'assets/project/library/Library.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMMAND+PALETTE+UI',
-                label: 'Command Palette UI'
-            },
-            {
-                src: 'assets/project/library/Library1.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+SHA-256+KEY+VAULT',
-                label: 'SHA-256 Key Vault'
->>>>>>> b7049c39e5e65fc6ee7b3ff210b3cb50ff3e7061
             },
             {
                 src: 'assets/thumbnail-proj/project4-shot3.jpg',
