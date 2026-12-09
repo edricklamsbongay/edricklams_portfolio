@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ALEX VANCE — Principal Design Engineer</title>
+    <title>EDLAMBONGAY_PORTFOLIO  &amp; Web Developer</title>
     <!-- Typography: Plus Jakarta Sans + JetBrains Mono + Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
             <span style="font-size: 0.62rem; color: var(--ink-tertiary);">SCREENSHOT PREVIEW</span>
         </div>
         <div style="flex: 1; overflow: hidden; background-color: #111114;">
-            <img id="bp-card-img" src="https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KINETIC+OS" alt="Project Screenshot Preview" class="bp-preview-img">
+            <img id="bp-card-img" src="https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KAPEHUB" alt="Project Screenshot Preview" class="bp-preview-img">
         </div>
     </div>
 
@@ -39,10 +39,35 @@
                 <span id="telemetry-coords" style="color: var(--ink-tertiary);">X: 0000 Y: 0000</span>
             </div>
 
-            <button id="noir-invert-btn" type="button" class="invert-btn font-mono" aria-label="Toggle Light and Dark Theme">
-                <span id="noir-invert-label">DARK</span>
-                <span>◐</span>
-            </button>
+            <div class="telemetry-controls-group">
+                <div id="live-visitors-pill" class="viewing-indicator-pill font-mono" title="Live Active Visitors on Site">
+                    <svg class="viewing-person-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M5 20a7 7 0 0 1 14 0"/>
+                    </svg>
+                    <span id="live-visitors-count">1</span>
+                </div>
+
+                <button id="ambient-music-btn" type="button" class="music-toggle-btn" aria-label="Play or Pause Background Music" aria-pressed="false" title="Play / Pause Music">
+                    <svg id="music-play-svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <polygon points="7,5 19,12 7,19"/>
+                    </svg>
+                    <svg id="music-pause-svg" viewBox="0 0 24 24" style="display: none;" aria-hidden="true">
+                        <rect x="6" y="5" width="4" height="14" rx="1"/>
+                        <rect x="14" y="5" width="4" height="14" rx="1"/>
+                    </svg>
+                </button>
+
+                <button id="noir-invert-btn" type="button" class="invert-btn font-mono" aria-label="Toggle Light and Dark Theme">
+                    <span id="noir-invert-label">DARK</span>
+                    <span>◐</span>
+                </button>
+            </div>
+
+            <audio id="bgAudio" loop preload="none" aria-hidden="true">
+                <source src="assets/Magnolia.mp3" type="audio/mpeg">
+            </audio>
+
         </div>
         <div class="scroll-progress-track" aria-hidden="true">
             <div id="scroll-progress-fill" class="scroll-progress-fill"></div>
@@ -53,7 +78,7 @@
          BOTTOM-CENTER FROSTED GLASS PILL NAVIGATION DOCK
          ========================================================================== -->
     <nav class="bottom-pill-dock" aria-label="Primary Floating Dock">
-        <a href="#top" class="dock-av" title="Back to Top">AV</a>
+        <a href="#top" class="dock-av" title="Back to Top">EDWX</a>
         <span class="dock-sep" aria-hidden="true"></span>
         <div class="dock-nav-group">
             <a href="#about" class="dock-item" data-section-link="about">About</a>
@@ -65,7 +90,9 @@
         <span class="dock-sep" aria-hidden="true"></span>
         <button id="dock-apps-trigger" type="button" class="dock-apps-pill" title="Scatter 20 Floating Stack Nodes">
             <span>APPS</span>
+            <!-- 
             <span>[20]</span>
+            -->
         </button>
     </nav>
 
@@ -130,22 +157,32 @@
 
                 <div class="about-split">
                     <div class="loupe-frame">
-                        <div id="about-portrait-stage" style="position: relative; width: 100%; aspect-ratio: 272 / 320; border-radius: 0.65rem; overflow: hidden; cursor: crosshair; background-color: var(--bg-muted);">
+                        <div class="loupe-frame-header font-mono">
+                            <span class="loupe-frame-dots" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            <span>Irasshaimase, Arigatōgozaimasu!</span>
+                        </div>
+                        <div id="about-portrait-stage" title="Hover to dissolve between Frame 01 and Frame 02" style="position: relative; width: 100%; aspect-ratio: 272 / 320; border-radius: 0.7rem; overflow: hidden; cursor: crosshair; background-color: var(--bg-muted);">
                             <!-- Second / Original Picture of Yourself -->
                             <img id="about-portrait-img"
                                  src="assets/profile/profile.jpg"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/544x640/18181c/f9f9f8?text=FRAME+02+%2F%2F+EDRICK';"
                                  alt="My Original Portrait"
                                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.6s var(--ease-out), filter 1.6s var(--ease-out); transform: scale(1.03); filter: blur(3px) contrast(96%);">
                             <!-- First / Front Picture (Hidden once Canvas Piece-by-Piece Tile Engine Takes Over) -->
                             <img id="about-front-img"
                                  src="assets/profile/yuta1.jpg"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/544x640/09090b/f9f9f8?text=FRAME+01+%2F%2F+HOVER+ME';"
                                  alt="Front Cover Picture"
                                  style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 1; transition: opacity 0.4s ease;">
                             <canvas id="xray-loupe-canvas" width="272" height="320" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; z-index: 3;"></canvas>
                         </div>
-                        <div class="font-mono" style="display: flex; justify-content: space-between; font-size: 0.64rem; color: var(--ink-tertiary); margin-top: 0.65rem;">
+                        <div class="loupe-frame-footer font-mono">
                             <span>A CREATIVE@EDWX.DEV</span>
-                            <span id="loupe-biometric">FRAME 01</span>
+                            <span id="loupe-biometric" class="loupe-status-pill">Kon'nichiwa!</span>
                         </div>
                     </div>
 
@@ -157,23 +194,57 @@
                             I'm a developer who cares about the small details — from a smooth transition to a clear interface. My goal is to make websites and applications that are visually refined, responsive, and genuinely useful.
                         </p>
 
-                        
                         <div class="metrics-strip">
-                            
-                            <!--
                             <div id="metric-experience">
-                                <div class="font-mono" style="font-size: 0.64rem; color: var(--ink-tertiary);">EXPERIENCE</div>
-                                <strong style="font-size: 1.7rem; font-weight: 800;">08+ YRS</strong>
+                                <div class="font-mono" style="font-size: 0.64rem; color: var(--ink-tertiary);">GENERATIVE TOOLS</div>
+                                <div class="gen-ai-tiles" aria-label="Generative AI Tools">
+                                    <!-- Gemini 4-point Sparkle -->
+                                    <span class="gen-ai-tile" title="Gemini">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                            <path d="M12 2C12.35 7.5 16.5 11.65 22 12C16.5 12.35 12.35 16.5 12 22C11.65 16.5 7.5 12.35 2 12C7.5 11.65 11.65 7.5 12 2Z"/>
+                                        </svg>
+                                    </span>
+                                    <!-- ChatGPT / OpenAI Interlocking Rosette -->
+                                    <span class="gen-ai-tile" title="ChatGPT">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 3.1a4.2 4.2 0 0 1 3.8 2.4 4.2 4.2 0 0 1 4 5.5 4.2 4.2 0 0 1-1.9 6.6 4.2 4.2 0 0 1-5.9 2.8 4.2 4.2 0 0 1-5.9-2.8 4.2 4.2 0 0 1-1.9-6.6 4.2 4.2 0 0 1 4-5.5A4.2 4.2 0 0 1 12 3.1Z"/>
+                                            <polygon points="12,8.5 15,10.25 15,13.75 12,15.5 9,13.75 9,10.25"/>
+                                            <line x1="12" y1="3.3" x2="12" y2="8.5"/>
+                                            <line x1="19.5" y1="7.7" x2="15" y2="10.25"/>
+                                            <line x1="19.5" y1="16.3" x2="15" y2="13.75"/>
+                                            <line x1="12" y1="20.7" x2="12" y2="15.5"/>
+                                            <line x1="4.5" y1="16.3" x2="9" y2="13.75"/>
+                                            <line x1="4.5" y1="7.7" x2="9" y2="10.25"/>
+                                        </svg>
+                                    </span>
+                                    <!-- Microsoft Copilot Ribbon -->
+                                    <span class="gen-ai-tile" title="Copilot">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M15.8 4.2c2.5 0 4.4 1.8 4.4 4.3 0 3.2-2.7 6.1-6.4 7.7l-3.6 1.6c-1.5.7-3.1.5-4.2-.4 1.1-.4 2.4-1.3 3.4-2.8l3.2-4.8c1.1-1.7 1.7-3.7 1.4-5.4.6-.1 1.2-.2 1.8-.2z"/>
+                                            <path d="M8.2 19.8c-2.5 0-4.4-1.8-4.4-4.3 0-3.2 2.7-6.1 6.4-7.7l3.6-1.6c1.5-.7 3.1-.5 4.2.4-1.1.4-2.4 1.3-3.4 2.8l-3.2 4.8c-1.1 1.7-1.7 3.7-1.4 5.4-.6.1-1.2.2-1.8.2z"/>
+                                        </svg>
+                                    </span>
+                                    <!-- Claude / Anthropic Starburst -->
+                                    <span class="gen-ai-tile" title="Claude">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+                                            <line x1="12" y1="3" x2="12" y2="21"/>
+                                            <line x1="3" y1="12" x2="21" y2="12"/>
+                                            <line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/>
+                                            <line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/>
+                                            <line x1="8.2" y1="3.8" x2="15.8" y2="20.2"/>
+                                            <line x1="20.2" y1="8.2" x2="3.8" y2="15.8"/>
+                                        </svg>
+                                    </span>
+                                </div>
                             </div>
-                            -->
 
                             <div id="metric-systems">
-                                <div class="font-mono" style="font-size: 0.64rem; color: var(--ink-tertiary);">PROJECTS BUILD</div>
-                                <strong style="font-size: 1.7rem; font-weight: 800;">5</strong>
+                                <div class="font-mono" style="font-size: 0.64rem; color: var(--ink-tertiary);">BASED IN</div>
+                                <strong style="display: block; font-size: 0.96rem; font-weight: 600; color: var(--ink-primary); margin-top: 0.45rem; line-height: 1.5;">PH (UTC+8)</strong>
                             </div>
                             <div id="metric-a11y">
                                 <div class="font-mono" style="font-size: 0.64rem; color: var(--ink-tertiary);">DETAIL-OBSESSED</div>
-                                <strong style="font-size: 1.7rem; font-weight: 800;">99.9%</strong>
+                                <strong style="display: block; font-size: 0.96rem; font-weight: 600; color: var(--ink-primary); margin-top: 0.45rem; line-height: 1.5;">WEB DEVELOPER</strong>
                             </div>
                         </div>
 
@@ -191,7 +262,7 @@
         <section id="stack" class="arch-section">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">02 // CAPABILITIES</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">02 — CAPABILITIES</div>
                     <h2 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">Skills &amp; Stack.</h2>
                     <p class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem;">
                         WHAT I USED<br>AND WORK WITH
@@ -200,9 +271,6 @@
 
                 <div>
                     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.45rem;">
-                        <!-- Temporarily hidden; remove this comment to restore the ALL filter.
-                        <button type="button" class="pill-tab is-active" data-stack-filter="ALL">ALL [20]</button>
-                        -->
                         <button type="button" class="pill-tab is-active" data-stack-filter="FRONTEND & MOBILE">FRONTEND &amp; MOBILE [07]</button>
                         <button type="button" class="pill-tab" data-stack-filter="BACKEND & DATA">BACKEND &amp; DATA [08]</button>
                         <button type="button" class="pill-tab" data-stack-filter="DESIGN & INFRA">DESIGN &amp; INFRA [05]</button>
@@ -219,7 +287,7 @@
         <section id="work" class="arch-section">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">03 // ARCHIVE</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">03 — ARCHIVE</div>
                     <h2 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">Sample Works</h2>
                     <p id="work-filter-caption" class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem;">
                         PROJECT I'VE BUILT
@@ -230,11 +298,13 @@
                     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.45rem;">
                         <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
                             <button type="button" class="pill-tab is-active" data-work-filter="ALL">ALL [05]</button>
+                            <!-- Temporarily hidden; remove this comment to restore category filters.
                             <button type="button" class="pill-tab" data-work-filter="SPATIAL / WEBGL">SPATIAL / WEBGL [02]</button>
                             <button type="button" class="pill-tab" data-work-filter="DESIGN INFRA">DESIGN INFRA [01]</button>
                             <button type="button" class="pill-tab" data-work-filter="SYSTEMS / OS">SYSTEMS / OS [02]</button>
+                            -->
                         </div>
-                        <span class="font-mono" style="font-size: 0.66rem; color: var(--ink-tertiary);">CLICK ROW FOR CASE STUDY →</span>
+                        <span class="font-mono" style="font-size: 0.66rem; color: var(--ink-tertiary);">CLICK ANY TO VIEW →</span>
                     </div>
 
                     <div id="projects-index-list"></div>
@@ -248,7 +318,7 @@
         <section id="experience" class="arch-section">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">04 // MY JOURNEY</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">04 — MY JOURNEY</div>
                     <h2 id="trajectory-heading" style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">Experience</h2>
                     <p id="trajectory-sub" class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem;">
                         EXPERIENCE &amp; EDUCATION
@@ -261,7 +331,11 @@
                             <button type="button" class="pill-tab is-active" data-trajectory-tab="WORK">EXPERIENCE</button>
                             <button type="button" class="pill-tab" data-trajectory-tab="EDUCATION">EDUCATION JOURNEY</button>
                         </div>
+                        
+                    <!--
                         <span class="font-mono" style="font-size: 0.66rem; color: var(--ink-tertiary);">EXPAND ENTRY FOR LOGS</span>
+                        -->
+                        
                     </div>
 
                     <div id="career-ledger-list"></div>
@@ -275,7 +349,7 @@
         <section id="certifications" class="arch-section">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">05 // CREDENTIALS</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">05 — CREDENTIALS</div>
                     <h2 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">Certifications</h2>
                     <p class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem;">
                         CLICK ANY TO VIEW<br>AND VERIFY...
@@ -304,7 +378,7 @@
         <section id="resume" class="arch-section">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">06 // BACKGROUND</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">06 — BACKGROUND</div>
                     <h2 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">RESUME</h2>
                     <p class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem; line-height: 1.55;">
                         COVERS MY EDUCATION, EXPERIENCE,<br>AND PROJECTS, ETC. — PDF AVAILABLE
@@ -318,15 +392,16 @@
                             <span style="font-size: 0.68rem; font-weight: 600;">FILE // EDRICK-BONGAY-RESUME.PDF</span>
                         </div>
                         <button id="cv-open-full-modal-top" type="button" class="font-mono" style="background: none; border: none; color: var(--ink-primary); font-size: 0.66rem; font-weight: 600; cursor: pointer; letter-spacing: 0.03em;">
-                            EXPAND FULL ↗
+                            FULL SCREEN ↗
                         </button>
                     </div>
 
                     <div class="cv-pdf-preview-stage">
                         <iframe id="cv-preview-iframe"
                                 class="cv-pdf-frame"
+                                scrolling="no"
                                 title="Resume PDF Half-Page Preview"
-                                srcdoc="<!DOCTYPE html><html><head><style>body{font-family:'Helvetica Neue',Arial,sans-serif;margin:0;padding:44px 52px;color:#09090b;background:#fff;line-height:1.5}header{border-bottom:2px solid #09090b;padding-bottom:16px;margin-bottom:22px;display:flex;justify-content:space-between;align-items:flex-end}h1{margin:0;font-size:28px;letter-spacing:-0.03em}p.sub{margin:4px 0 0;font-size:12px;letter-spacing:0.08em;color:#52525b;text-transform:uppercase}.meta{text-align:right;font-size:11px;color:#52525b;line-height:1.6}h2{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#71717a;border-bottom:1px solid #e4e4e7;padding-bottom:5px;margin:20px 0 10px}.job{margin-bottom:14px}.job-head{display:flex;justify-content:space-between;font-size:13px;font-weight:700}ul{margin:4px 0 0 18px;padding:0;font-size:12px;color:#27272a}li{margin-bottom:3px}</style></head><body><header><div><h1>ALEX VANCE</h1><p class='sub'>Principal Design Engineer — Architecture &amp; Interaction</p></div><div class='meta'>hello@alexvance.dev<br>github.com/alexvance<br>Quezon City, Metro Manila (UTC+8)</div></header><h2>Summary</h2><p style='font-size:12.5px;color:#27272a'>Principal Design Engineer with 08+ years of experience building high-throughput web applications, multi-brand design token systems, and 60fps WebGL spatial tools.</p><h2>Experience</h2><div class='job'><div class='job-head'><span>Principal Design Engineer — Linear / Studio</span><span>2023 — Present</span></div><ul><li>Engineered an instanced WebGL2 spatial canvas supporting 75,000+ concurrent nodes with sub-4ms frame budgets.</li><li>Built an automated Figma-to-React token compiler adopted across 14 product squads, cutting JS payload by 54%.</li></ul></div><div class='job'><div class='job-head'><span>Staff Frontend Architect — Aether Cloud Systems</span><span>2021 — 2023</span></div><ul><li>Led observability UI architecture across 14 engineering squads; achieved 100/100 Lighthouse scores and WCAG AAA compliance.</li></ul></div></body></html>">
+                                src="assets/project/resume/resume.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH">
                         </iframe>
 
                         <div class="cv-pdf-fade-overlay" style="gap: 0.65rem;">
@@ -334,8 +409,8 @@
                                 <span>PREVIEW FULL RESUME</span>
                                 <span>↗</span>
                             </button>
-                            <a id="cv-half-download-link" href="assets/Alex-Vance-Resume.pdf" download="Alex-Vance-Resume.pdf" class="btn-outline-ink font-mono" style="font-size: 0.7rem; background-color: var(--bg-surface);">
-                                <span>DOWNLOAD PDF</span>
+                            <a id="cv-half-download-link" href="assets/project/resume/resume.pdf" download="Edrick-Bongay-Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline-ink font-mono" style="font-size: 0.7rem; background-color: var(--bg-surface);">
+                                <span>PRINT / SAVE PDF</span>
                                 <span>↓</span>
                             </a>
                         </div>
@@ -350,7 +425,7 @@
         <footer id="contact" class="arch-section" style="padding-bottom: 7.5rem;">
             <div class="wrap rail-layout">
                 <aside class="rail-sticky">
-                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">07 // REACH OUT</div>
+                    <div class="font-mono" style="font-size: 0.72rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">07 — REACH OUT</div>
                     <h2 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em;">Contact</h2>
                     <p class="font-mono" style="font-size: 0.68rem; color: var(--ink-secondary); margin-top: 0.7rem;">
                         DIRECT MESSAGE<br>HAVE A PROJECT IN MIND,<br>AND COLLABORATIONS?
@@ -362,32 +437,38 @@
                     <div id="contact-email-banner" style="border: 1px solid var(--hairline); background-color: var(--bg-surface); border-radius: 1.25rem; padding: clamp(1.35rem, 3vw, 2rem); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; cursor: pointer;">
                         <div>
                             <div class="font-mono" style="font-size: 0.66rem; color: var(--ink-tertiary); margin-bottom: 0.35rem;">DIRECT EMAIL</div>
-                            <div style="font-size: clamp(1.35rem, 3.2vw, 2.3rem); font-weight: 800; letter-spacing: -0.03em;">edricklamsbongay@gmail.com</div>
+                            <div style="font-size: clamp(1.2rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; word-break: break-all;">edricklamsbongay@gmail.com</div>
                         </div>
                         <span id="email-copy-pill" class="pill-tab">COPY ADDRESS ⎘</span>
                     </div>
 
                     <!-- Dispatch Form -->
-                    <form id="dispatch-form" style="border: 1px solid var(--hairline); background-color: var(--bg-surface); border-radius: 1.25rem; padding: clamp(1.35rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 1.15rem;">
+                    <!-- ==================================================================
+                         PALATANDAAN: WEB3FORMS CONTACT FORM (ILAGAY ANG ACCESS KEY SA IBABA)
+                         ================================================================== -->
+                    <form id="dispatch-form" action="https://api.web3forms.com/submit" method="POST" style="border: 1px solid var(--hairline); background-color: var(--bg-surface); border-radius: 1.25rem; padding: clamp(1.35rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 1.15rem;">
+                        <!-- PALATANDAAN: PALITAN ANG VALUE NG IYONG WEB3FORMS ACCESS KEY -->
+                        <input type="hidden" id="web3forms-access-key" name="access_key" value="ca4f1112-b02b-44b8-8580-680265af4ca5">
+
                         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
                             <div>
                                 <label for="disp-name" class="font-mono" style="display: block; font-size: 0.66rem; color: var(--ink-secondary); margin-bottom: 0.4rem;">NAME / ORGANIZATION *</label>
-                                <input id="disp-name" type="text" required placeholder="Kurapika Doe" class="field-input">
+                                <input id="disp-name" name="name" type="text" required placeholder="Mina Myoui" class="field-input">
                             </div>
                             <div>
                                 <label for="disp-email" class="font-mono" style="display: block; font-size: 0.66rem; color: var(--ink-secondary); margin-bottom: 0.4rem;">RETURN ADDRESS *</label>
-                                <input id="disp-email" type="email" required placeholder="kurapika@company.com" class="field-input">
+                                <input id="disp-email" name="email" type="email" required placeholder="minamyoui@company.com" class="field-input">
                             </div>
                         </div>
 
                         <div>
                             <label for="disp-scope" class="font-mono" style="display: block; font-size: 0.66rem; color: var(--ink-secondary); margin-bottom: 0.4rem;">SUBJECT</label>
-                            <input id="disp-scope" type="text" placeholder="Project inquiry, collaboration, or role..." class="field-input">
+                            <input id="disp-scope" name="subject" type="text" placeholder="Project inquiry, collaboration, or role..." class="field-input">
                         </div>
 
                         <div>
                             <label for="disp-msg" class="font-mono" style="display: block; font-size: 0.66rem; color: var(--ink-secondary); margin-bottom: 0.4rem;">NEW MESSAGE *</label>
-                            <textarea id="disp-msg" rows="4" required placeholder="Describe your product goals, context or concern inquiry..." class="field-input"></textarea>
+                            <textarea id="disp-msg" name="message" rows="4" required placeholder="Describe your product goals, context or concern inquiry..." class="field-input"></textarea>
                         </div>
 
                         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.4rem;">
@@ -404,10 +485,9 @@
                         <div style="display: flex; flex-wrap: wrap; gap: 1.4rem; font-size: 0.72rem;">
                             <a href="https://www.certiport.com/portal/pages/credentialverification.aspx" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">GITHUB ↗</a>
                             <a href="https://www.linkedin.com/in/edrick-bongay" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">LINKEDIN ↗</a>
-                            <a href="https://www.facebook.com/minarimyoui.dubutozaki2428" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">FACEBOOK↗</a>
+                            <a href="https://www.facebook.com/minarimyoui.dubutozaki2428" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">FACEBOOK ↗</a>
                             <a href="viber://chat?number=%09936570016" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">VIBER ↗</a>
                             <a href="tel:+639936570016" target="_blank" rel="noopener noreferrer" style="color: var(--ink-primary); text-decoration: none;">CONTACT ↗</a>
-
                         </div>
                         <div style="font-size: 0.68rem; color: var(--ink-tertiary);">
                             © 2026 Edrick Bongay - PH(UTC+8).
@@ -526,22 +606,21 @@
             <div class="cv-pdf-topbar font-mono">
                 <div style="display: flex; align-items: center; gap: 0.6rem;">
                     <span style="width: 7px; height: 7px; border-radius: 50%; background-color: var(--ink-primary);"></span>
-                    <span style="font-size: 0.68rem; font-weight: 600;">FULL DOCUMENT // ALEX-VANCE-RESUME.PDF</span>
+                    <span style="font-size: 0.68rem; font-weight: 600;">FULL DOCUMENT // EDRICK-BONGAY-RESUME.PDF</span>
                 </div>
                 <div style="display: flex; align-items: center; gap: 0.65rem;">
-                    <a href="assets/Alex-Vance-Resume.pdf" download="Alex-Vance-Resume.pdf" class="btn-solid-ink font-mono" style="font-size: 0.66rem; padding: 0.42rem 0.9rem;">
-                        DOWNLOAD PDF ↓
-                    </a>
+                    <button id="cv-modal-print-btn" type="button" class="btn-solid-ink font-mono" style="font-size: 0.66rem; padding: 0.42rem 0.9rem;">
+                        PRINT / SAVE PDF ↓
+                    </button>
                     <button id="cv-full-modal-close" type="button" class="pill-tab" style="padding: 0.38rem 0.75rem;">
                         ESC / CLOSE ✕
                     </button>
                 </div>
             </div>
-            <!-- Replace srcdoc with: src="assets/Alex-Vance-Resume.pdf#toolbar=0&navpanes=0" once your PDF file is placed in /assets/ -->
             <iframe id="cv-modal-pdf-iframe"
                     class="cv-modal-pdf-frame"
                     title="Full Resume PDF Viewer"
-                    srcdoc="<!DOCTYPE html><html><head><style>body{font-family:'Helvetica Neue',Arial,sans-serif;margin:0;padding:52px 60px;color:#09090b;background:#fff;line-height:1.55}header{border-bottom:2px solid #09090b;padding-bottom:18px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:flex-end}h1{margin:0;font-size:30px;letter-spacing:-0.03em}p.sub{margin:4px 0 0;font-size:12px;letter-spacing:0.08em;color:#52525b;text-transform:uppercase}.meta{text-align:right;font-size:11.5px;color:#52525b;line-height:1.6}h2{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#71717a;border-bottom:1px solid #e4e4e7;padding-bottom:6px;margin:24px 0 12px}.job{margin-bottom:16px}.job-head{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700}.job-sub{font-size:11.5px;color:#52525b;margin-bottom:4px}ul{margin:5px 0 0 18px;padding:0;font-size:12.5px;color:#27272a}li{margin-bottom:4px}.skills{font-size:12px;color:#27272a;line-height:1.7}</style></head><body><header><div><h1>ALEX VANCE</h1><p class='sub'>Principal Design Engineer — Architecture &amp; Interaction</p></div><div class='meta'>hello@alexvance.dev<br>github.com/alexvance<br>Quezon City, Metro Manila (UTC+8)</div></header><h2>Summary</h2><p style='font-size:13px;color:#27272a'>Principal Design Engineer with 08+ years of experience building high-throughput web applications, multi-brand design token systems, and 60fps WebGL spatial tools. Trusted to lead 0→1 frontend architecture and developer tooling.</p><h2>Experience</h2><div class='job'><div class='job-head'><span>Principal Design Engineer — Linear / Studio</span><span>2023 — Present</span></div><ul><li>Engineered an instanced WebGL2 spatial canvas supporting 75,000+ concurrent nodes with sub-4ms frame budgets.</li><li>Built an automated Figma-to-React token compiler adopted across 14 product squads, cutting JS payload by 54%.</li><li>Established deterministic state machines and zero-CLS fluid typography across core web surfaces.</li></ul></div><div class='job'><div class='job-head'><span>Staff Frontend Architect — Aether Cloud Systems</span><span>2021 — 2023</span></div><ul><li>Led observability UI architecture across 14 engineering squads; achieved 100/100 Lighthouse scores and WCAG AAA compliance.</li><li>Designed a virtualized Canvas flamegraph scrubber capable of inspecting 1.6M distributed traces smoothly.</li></ul></div><div class='job'><div class='job-head'><span>Creative Technologist — Monolith Interactive Lab</span><span>2019 — 2021</span></div><ul><li>Delivered custom GLSL product configurators, Node.js/PostgreSQL APIs, and zero-CLS fluid typography systems.</li></ul></div><div class='job'><div class='job-head'><span>UI Systems Engineer — Vectra Digital</span><span>2018 — 2019</span></div><ul><li>Authored 60+ accessible React component primitives and automated Docker CI/CD regression pipelines.</li></ul></div><h2>Technical Stack</h2><p class='skills'><strong>Frontend &amp; 3D:</strong> React 19, Next.js, TypeScript, Three.js / WebGL2, GLSL Shaders, Tailwind CSS<br><strong>Backend &amp; Infrastructure:</strong> Node.js, PostgreSQL, Docker, Vercel Edge, Git, CI/CD</p><h2>Education &amp; Certifications</h2><div class='job'><div class='job-head'><span>B.S. Computer Science — University of the Philippines</span><span>Magna Cum Laude</span></div><div class='job-sub'>AWS Certified Solutions Architect (Pro) · Certified Kubernetes Administrator (CKA) · WCAG AAA Architect</div></div></body></html>">
+                    srcdoc="<!DOCTYPE html><html><head><style>body{font-family:'Helvetica Neue',Arial,sans-serif;margin:0;padding:52px 60px;color:#09090b;background:#fff;line-height:1.55}header{border-bottom:2px solid #09090b;padding-bottom:18px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:flex-end}h1{margin:0;font-size:30px;letter-spacing:-0.03em}p.sub{margin:4px 0 0;font-size:12px;letter-spacing:0.08em;color:#52525b;text-transform:uppercase}.meta{text-align:right;font-size:11.5px;color:#52525b;line-height:1.6}h2{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#71717a;border-bottom:1px solid #e4e4e7;padding-bottom:6px;margin:24px 0 12px}.job{margin-bottom:16px}.job-head{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700}.job-sub{font-size:11.5px;color:#52525b;margin-bottom:4px}ul{margin:5px 0 0 18px;padding:0;font-size:12.5px;color:#27272a}li{margin-bottom:4px}.skills{font-size:12px;color:#27272a;line-height:1.7}</style></head><body><header><div><h1>EDRICK BONGAY</h1><p class='sub'>Front &amp; Web Developer — Architecture &amp; Interaction</p></div><div class='meta'>edricklamsbongay@gmail.com<br>linkedin.com/in/edrick-bongay<br>Valenzuela City, Metro Manila (UTC+8)</div></header><h2>Summary</h2><p style='font-size:13px;color:#27272a'>Front &amp; Web Developer focused on building clean, thoughtful, and user-friendly digital experiences that balance design, technology, and purpose.</p><h2>Experience</h2><div class='job'><div class='job-head'><span>IT/Web Developer Intern — Philippines Economic Zone Authority (PEZA)</span><span>2026 · 520 HRS</span></div><ul><li>Created and designed visual graphic posters for the ISMS Awareness Campaign.</li><li>Handled PC troubleshooting, restore points, system updates, and system maintenance.</li><li>Led website migration, UI enhancement, and responsive design improvements.</li></ul></div><h2>Featured Projects</h2><div class='job'><div class='job-head'><span>KAPEHUB — Coffee Ordering Mobile Application</span><span>SwiftUI · Figma</span></div><ul><li>Designed end-to-end UI/UX in Figma and implemented natively in SwiftUI with favorites, cart, and animated checkout.</li></ul></div><div class='job'><div class='job-head'><span>SLEEPWISE MONITORING — Smart Sleep Tracking System</span><span>Python · Raspberry Pico · JS/CSS</span></div><ul><li>Monitors sleep patterns, heart rate, body movement, and snoring to provide actionable wellness insights.</li></ul></div><h2>Technical Stack</h2><p class='skills'><strong>Frontend &amp; Mobile:</strong> HTML, CSS, JavaScript, React, Next.js, Flutter, SwiftUI<br><strong>Backend &amp; Data:</strong> Node.js, Python, PHP, PostgreSQL, MySQL, SQL Server, Firebase, Vercel<br><strong>Design &amp; Infrastructure:</strong> Figma, Canva, Adobe Photoshop, Git, VS Code</p><h2>Education &amp; Certifications</h2><div class='job'><div class='job-head'><span>B.S. in Information Technology — Our Lady of Fatima University</span><span>2022 — 2026</span></div><div class='job-sub'>Cisco CCST Cybersecurity · Lean Six Sigma Green Belt · ITS Python · ITS Networking</div></div></body></html>">
             </iframe>
         </div>
     </div>
@@ -552,7 +631,7 @@
     <div id="intern-lightbox-layer" class="backdrop-layer" style="display: flex; padding: 1.25rem;">
         <div class="intern-lightbox-card" role="dialog" aria-modal="true" aria-label="Internship Photo Documentation">
             <div class="cv-pdf-topbar font-mono">
-                <span id="intern-lb-counter" style="font-size: 0.68rem; font-weight: 600;">LOG // 01 OF 03</span>
+                <span id="intern-lb-counter" style="font-size: 0.68rem; font-weight: 600;">DOCUMENTATION</span>
                 <div style="display: flex; align-items: center; gap: 0.5rem;">
                     <button id="intern-lb-prev" type="button" class="pill-tab" style="padding: 0.32rem 0.7rem;">← PREV</button>
                     <button id="intern-lb-next" type="button" class="pill-tab" style="padding: 0.32rem 0.7rem;">NEXT →</button>
@@ -563,13 +642,6 @@
                  src="https://placehold.co/1000x620/0d0d10/fafafa?text=01+%2F%2F+INTERNSHIP+WORKSTATION"
                  alt="Internship Documentation"
                  class="intern-lightbox-img">
-            <div style="padding: 1.15rem 1.35rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;">
-                <div>
-                    <h4 id="intern-lb-title" style="font-size: 1.05rem; font-weight: 700;">Frontend Architecture &amp; Sprint Review</h4>
-                    <p id="intern-lb-desc" style="font-size: 0.84rem; color: var(--ink-secondary); margin-top: 0.2rem;">Collaborating with senior engineers on component token integration and UI testing.</p>
-                </div>
-                <span id="intern-lb-date" class="font-mono" style="font-size: 0.66rem; color: var(--ink-tertiary);">2025 · MANILA</span>
-            </div>
         </div>
     </div>
 

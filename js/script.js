@@ -2,28 +2,28 @@
    1. PORTFOLIO DATA MODELS
    ======================================================================== */
 const STACK_NODES = [
-    { id: 'html', name: 'HTML', cat: 'FRONTEND & MOBILE', exp: '8 YRS', pct: 99, usage: 'Semantic WCAG AAA & SEO Markup', icon: '<polygon points="4,3 20,3 18.5,19 12,21 5.5,19"/><path d="M8.5 8h7l-.3 3.5H9.2l.3 3.5L12 16l2.5-1 .3-2"/>' },
-    { id: 'css', name: 'CSS', cat: 'FRONTEND & MOBILE', exp: '8 YRS', pct: 98, usage: 'Fluid Grid, Tokens & Keyframes', icon: '<polygon points="4,3 20,3 18.5,19 12,21 5.5,19"/><path d="M8 8h8l-.4 3.5H9.5m6 0L15 15.5 12 16.5l-3-1-.2-2"/>' },
-    { id: 'javascript', name: 'JavaScript', cat: 'FRONTEND & MOBILE', exp: '8 YRS', pct: 98, usage: 'ES2026 Async, Canvas & DOM', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M10 9v5.5a1.5 1.5 0 0 1-3 0M13.5 14.8c.5.7 1.3 1 2.1.9.9-.1 1.4-.7 1.3-1.4-.1-.8-.9-1-1.9-1.3-.9-.3-1.5-.7-1.4-1.5.1-.8.8-1.3 1.7-1.3.7 0 1.3.3 1.7.8"/>' },
-    { id: 'react', name: 'React', cat: 'FRONTEND & MOBILE', exp: '8 YRS', pct: 98, usage: 'Used in Kinetic OS, Trace & 18 apps', icon: '<circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(90 12 12)"/>' },
-    { id: 'nextjs', name: 'Next.js', cat: 'FRONTEND & MOBILE', exp: '6 YRS', pct: 96, usage: 'Hybrid SSR & Edge App Router', icon: '<circle cx="12" cy="12" r="9"/><path d="M9 15V9l6.5 8M15 9v5"/>' },
-    { id: 'flutter', name: 'Flutter', cat: 'FRONTEND & MOBILE', exp: '4 YRS', pct: 92, usage: 'Cross-Platform 60fps Mobile Apps', icon: '<polygon points="14,3 5,12 7.8,14.8 19.6,3"/><polygon points="14,11.5 9.2,16.3 14,21 19.6,21 14.8,16.3 19.6,11.5"/>' },
-    { id: 'swiftui', name: 'SwiftUI', cat: 'FRONTEND & MOBILE', exp: '4 YRS', pct: 90, usage: 'Declarative iOS & macOS Interfaces', icon: '<path d="M19.5 16.5c-2.2 2.5-6 3.5-9.8 2-3.4-1.3-5.7-4.4-6.2-7.8 2.2 2 5.2 3.1 8 2.8-2.8-2.3-4.6-5.4-5-8.5 2.6 2.8 5.8 4.8 9.2 5.6-.4-2.1-1.3-4-2.6-5.6 3.6 2 6.2 5.6 6.4 9.8.1.6 0 1.2 0 1.7z"/>' },
+    { id: 'html', name: 'HTML', cat: 'FRONTEND & MOBILE', level: 'ADVANCED', exp: '8 YRS', pct: 99, usage: 'Semantic WCAG AAA & SEO Markup', icon: '<polygon points="4,3 20,3 18.5,19 12,21 5.5,19"/><path d="M8.5 8h7l-.3 3.5H9.2l.3 3.5L12 16l2.5-1 .3-2"/>' },
+    { id: 'css', name: 'CSS', cat: 'FRONTEND & MOBILE', level: 'ADVANCED', exp: '8 YRS', pct: 98, usage: 'Fluid Grid, Tokens & Keyframes', icon: '<polygon points="4,3 20,3 18.5,19 12,21 5.5,19"/><path d="M8 8h8l-.4 3.5H9.5m6 0L15 15.5 12 16.5l-3-1-.2-2"/>' },
+    { id: 'javascript', name: 'JavaScript', cat: 'FRONTEND & MOBILE', level: 'ADVANCED', exp: '8 YRS', pct: 98, usage: 'ES2026 Async, Canvas & DOM', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M10 9v5.5a1.5 1.5 0 0 1-3 0M13.5 14.8c.5.7 1.3 1 2.1.9.9-.1 1.4-.7 1.3-1.4-.1-.8-.9-1-1.9-1.3-.9-.3-1.5-.7-1.4-1.5.1-.8.8-1.3 1.7-1.3.7 0 1.3.3 1.7.8"/>' },
+    { id: 'react', name: 'React', cat: 'FRONTEND & MOBILE', level: 'ADVANCED', exp: '8 YRS', pct: 98, usage: 'Used in Kinetic OS, Trace & 18 apps', icon: '<circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(90 12 12)"/>' },
+    { id: 'nextjs', name: 'Next.js', cat: 'FRONTEND & MOBILE', level: 'PROFICIENT', exp: '6 YRS', pct: 96, usage: 'Hybrid SSR & Edge App Router', icon: '<circle cx="12" cy="12" r="9"/><path d="M9 15V9l6.5 8M15 9v5"/>' },
+    { id: 'flutter', name: 'Flutter', cat: 'FRONTEND & MOBILE', level: 'INTERMEDIATE', exp: '4 YRS', pct: 92, usage: 'Cross-Platform 60fps Mobile Apps', icon: '<polygon points="14,3 5,12 7.8,14.8 19.6,3"/><polygon points="14,11.5 9.2,16.3 14,21 19.6,21 14.8,16.3 19.6,11.5"/>' },
+    { id: 'swiftui', name: 'SwiftUI', cat: 'FRONTEND & MOBILE', level: 'INTERMEDIATE', exp: '4 YRS', pct: 90, usage: 'Declarative iOS & macOS Interfaces', icon: '<path d="M19.5 16.5c-2.2 2.5-6 3.5-9.8 2-3.4-1.3-5.7-4.4-6.2-7.8 2.2 2 5.2 3.1 8 2.8-2.8-2.3-4.6-5.4-5-8.5 2.6 2.8 5.8 4.8 9.2 5.6-.4-2.1-1.3-4-2.6-5.6 3.6 2 6.2 5.6 6.4 9.8.1.6 0 1.2 0 1.7z"/>' },
 
-    { id: 'nodejs', name: 'Node.js', cat: 'BACKEND & DATA', exp: '8 YRS', pct: 95, usage: 'Low-Latency Event Pipelines', icon: '<polygon points="12,2.8 20,7.4 20,16.6 12,21.2 4,16.6 4,7.4"/><path d="M9.5 14.5v-5l5 5v-5"/>' },
-    { id: 'python', name: 'Python', cat: 'BACKEND & DATA', exp: '7 YRS', pct: 94, usage: 'FastAPI Services & Automation', icon: '<path d="M12 3c-3 0-3 1.4-3 3v2h6v1H7c-2 0-3 1.3-3 3.5S5 16 7 16h1.5v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.4 0 2.5-1.1 2.5-2.5V6c0-1.6-1.2-3-3-3h-3z"/><circle cx="10.2" cy="5.5" r="0.7"/><path d="M12 21c3 0 3-1.4 3-3v-2H9v-1h8c2 0 3-1.3 3-3.5S19 8 17 8h-1.5v2.2c0-1.6-1.3 2.8-3 2.8h-4C7.1 13 6 14.1 6 15.5V18c0 1.6 1.2 3 3 3h3z"/><circle cx="13.8" cy="18.5" r="0.7"/>' },
-    { id: 'php', name: 'PHP', cat: 'BACKEND & DATA', exp: '7 YRS', pct: 93, usage: 'Laravel REST APIs & Web Backends', icon: '<ellipse cx="12" cy="12" rx="9.5" ry="5.5"/><path d="M6.2 14V9.8h1.9a1.3 1.3 0 0 1 0 2.6H6.2M10.8 14V8.5M10.8 11.2h1.6c.7 0 1.2.5 1.2 1.2V14M15.4 14V9.8h1.9a1.3 1.3 0 0 1 0 2.6h-1.9"/>' },
-    { id: 'postgres', name: 'PostgreSQL', cat: 'BACKEND & DATA', exp: '7 YRS', pct: 93, usage: 'Partitioned Time-Series & CRDTs', icon: '<ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6"/>' },
-    { id: 'mysql', name: 'MySQL', cat: 'BACKEND & DATA', exp: '7 YRS', pct: 94, usage: 'Relational Schemas & Query Tuning', icon: '<ellipse cx="12" cy="5.5" rx="6.5" ry="2.5"/><path d="M5.5 5.5v13c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-13M5.5 10c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5M5.5 14.5c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5"/>' },
-    { id: 'sqlserver', name: 'SQL Server', cat: 'BACKEND & DATA', exp: '6 YRS', pct: 91, usage: 'Enterprise T-SQL & Stored Procs', icon: '<rect x="4" y="4" width="16" height="4.5" rx="1.2"/><rect x="4" y="10" width="16" height="4.5" rx="1.2"/><rect x="4" y="16" width="16" height="4.5" rx="1.2"/><circle cx="7.5" cy="6.25" r="0.8"/><circle cx="7.5" cy="12.25" r="0.8"/><circle cx="7.5" cy="18.25" r="0.8"/>' },
-    { id: 'firebase', name: 'Firebase', cat: 'BACKEND & DATA', exp: '6 YRS', pct: 95, usage: 'Realtime Firestore, Auth & Hosting', icon: '<path d="M6.5 17.5L9 4.5l3.2 5.8L15.8 6l2.2 11.5L12 20.8l-5.5-3.3z"/><path d="M6.5 17.5L15.8 6"/>' },
-    { id: 'vercel', name: 'Vercel', cat: 'BACKEND & DATA', exp: '6 YRS', pct: 95, usage: 'Global Edge Compute & Telemetry', icon: '<polygon points="12,4 21,19.5 3,19.5"/>' },
+    { id: 'nodejs', name: 'Node.js', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '8 YRS', pct: 95, usage: 'Low-Latency Event Pipelines', icon: '<polygon points="12,2.8 20,7.4 20,16.6 12,21.2 4,16.6 4,7.4"/><path d="M9.5 14.5v-5l5 5v-5"/>' },
+    { id: 'python', name: 'Python', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '7 YRS', pct: 94, usage: 'FastAPI Services & Automation', icon: '<path d="M12 3c-3 0-3 1.4-3 3v2h6v1H7c-2 0-3 1.3-3 3.5S5 16 7 16h1.5v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.4 0 2.5-1.1 2.5-2.5V6c0-1.6-1.2-3-3-3h-3z"/><circle cx="10.2" cy="5.5" r="0.7"/><path d="M12 21c3 0 3-1.4 3-3v-2H9v-1h8c2 0 3-1.3 3-3.5S19 8 17 8h-1.5v2.2c0-1.6-1.3 2.8-3 2.8h-4C7.1 13 6 14.1 6 15.5V18c0 1.6 1.2 3 3 3h3z"/><circle cx="13.8" cy="18.5" r="0.7"/>' },
+    { id: 'php', name: 'PHP', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '7 YRS', pct: 93, usage: 'Laravel REST APIs & Web Backends', icon: '<ellipse cx="12" cy="12" rx="9.5" ry="5.5"/><path d="M6.2 14V9.8h1.9a1.3 1.3 0 0 1 0 2.6H6.2M10.8 14V8.5M10.8 11.2h1.6c.7 0 1.2.5 1.2 1.2V14M15.4 14V9.8h1.9a1.3 1.3 0 0 1 0 2.6h-1.9"/>' },
+    { id: 'postgres', name: 'PostgreSQL', cat: 'BACKEND & DATA', level: 'INTERMEDIATE', exp: '7 YRS', pct: 93, usage: 'Partitioned Time-Series & CRDTs', icon: '<ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6"/>' },
+    { id: 'mysql', name: 'MySQL', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '7 YRS', pct: 94, usage: 'Relational Schemas & Query Tuning', icon: '<ellipse cx="12" cy="5.5" rx="6.5" ry="2.5"/><path d="M5.5 5.5v13c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-13M5.5 10c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5M5.5 14.5c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5"/>' },
+    { id: 'sqlserver', name: 'SQL Server', cat: 'BACKEND & DATA', level: 'INTERMEDIATE', exp: '6 YRS', pct: 91, usage: 'Enterprise T-SQL & Stored Procs', icon: '<rect x="4" y="4" width="16" height="4.5" rx="1.2"/><rect x="4" y="10" width="16" height="4.5" rx="1.2"/><rect x="4" y="16" width="16" height="4.5" rx="1.2"/><circle cx="7.5" cy="6.25" r="0.8"/><circle cx="7.5" cy="12.25" r="0.8"/><circle cx="7.5" cy="18.25" r="0.8"/>' },
+    { id: 'firebase', name: 'Firebase', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '6 YRS', pct: 95, usage: 'Realtime Firestore, Auth & Hosting', icon: '<path d="M6.5 17.5L9 4.5l3.2 5.8L15.8 6l2.2 11.5L12 20.8l-5.5-3.3z"/><path d="M6.5 17.5L15.8 6"/>' },
+    { id: 'vercel', name: 'Vercel', cat: 'BACKEND & DATA', level: 'PROFICIENT', exp: '6 YRS', pct: 95, usage: 'Global Edge Compute & Telemetry', icon: '<polygon points="12,4 21,19.5 3,19.5"/>' },
 
-    { id: 'figma', name: 'Figma', cat: 'DESIGN & INFRA', exp: '7 YRS', pct: 95, usage: 'Token Compilers & UI Kits', icon: '<path d="M9.5 3.5h2.5v5H9.5a2.5 2.5 0 0 1 0-5zM12 3.5h2.5a2.5 2.5 0 0 1 0 5H12v-5zM9.5 8.5H12v5H9.5a2.5 2.5 0 0 1 0-5zM14.5 8.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9.5 13.5H12V16a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 2.5-2.5z"/>' },
-    { id: 'canva', name: 'Canva', cat: 'DESIGN & INFRA', exp: '6 YRS', pct: 94, usage: 'Brand Decks & Rapid Visual Assets', icon: '<circle cx="12" cy="12" r="9"/><path d="M14.8 9.2a3.8 3.8 0 1 0 0 5.6"/>' },
-    { id: 'photoshop', name: 'Adobe Photoshop', cat: 'DESIGN & INFRA', exp: '8 YRS', pct: 95, usage: 'Photo Compositing & Retouching', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M7.5 15V9h2.2a1.8 1.8 0 0 1 0 3.6H7.5M16.2 11.4c-.4-.5-1-.7-1.6-.6-.7.1-1.1.5-1 1 .1.6.7.8 1.5 1 .8.2 1.3.6 1.2 1.3-.1.7-.7 1.1-1.5 1.1-.7 0-1.2-.2-1.6-.7"/>' },
-    { id: 'git', name: 'Git', cat: 'DESIGN & INFRA', exp: '8 YRS', pct: 98, usage: 'Monorepo Governance & Release CI', icon: '<circle cx="6.5" cy="6.5" r="2"/><circle cx="17.5" cy="6.5" r="2"/><circle cx="6.5" cy="17.5" r="2"/><path d="M6.5 8.5v7M8.5 6.5h4.5c1.5 0 2.5 1 2.5 2.5v1.5"/>' },
-    { id: 'vscode', name: 'VS Code', cat: 'DESIGN & INFRA', exp: '8 YRS', pct: 97, usage: 'Custom AST & LSP Extensions', icon: '<path d="M16.5 3.5L7.5 12l9 8.5 3.5-1.8V5.3L16.5 3.5zM4 8.2l3.5 3.8L4 15.8"/>' }
+    { id: 'figma', name: 'Figma', cat: 'DESIGN & INFRA', level: 'ADVANCED', exp: '7 YRS', pct: 95, usage: 'Token Compilers & UI Kits', icon: '<path d="M9.5 3.5h2.5v5H9.5a2.5 2.5 0 0 1 0-5zM12 3.5h2.5a2.5 2.5 0 0 1 0 5H12v-5zM9.5 8.5H12v5H9.5a2.5 2.5 0 0 1 0-5zM14.5 8.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9.5 13.5H12V16a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 2.5-2.5z"/>' },
+    { id: 'canva', name: 'Canva', cat: 'DESIGN & INFRA', level: 'ADVANCED', exp: '6 YRS', pct: 94, usage: 'Brand Decks & Rapid Visual Assets', icon: '<circle cx="12" cy="12" r="9"/><path d="M14.8 9.2a3.8 3.8 0 1 0 0 5.6"/>' },
+    { id: 'photoshop', name: 'Adobe Photoshop', cat: 'DESIGN & INFRA', level: 'PROFICIENT', exp: '8 YRS', pct: 95, usage: 'Photo Compositing & Retouching', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M7.5 15V9h2.2a1.8 1.8 0 0 1 0 3.6H7.5M16.2 11.4c-.4-.5-1-.7-1.6-.6-.7.1-1.1.5-1 1 .1.6.7.8 1.5 1 .8.2 1.3.6 1.2 1.3-.1.7-.7 1.1-1.5 1.1-.7 0-1.2-.2-1.6-.7"/>' },
+    { id: 'git', name: 'Git', cat: 'DESIGN & INFRA', level: 'ADVANCED', exp: '8 YRS', pct: 98, usage: 'Monorepo Governance & Release CI', icon: '<circle cx="6.5" cy="6.5" r="2"/><circle cx="17.5" cy="6.5" r="2"/><circle cx="6.5" cy="17.5" r="2"/><path d="M6.5 8.5v7M8.5 6.5h4.5c1.5 0 2.5 1 2.5 2.5v1.5"/>' },
+    { id: 'vscode', name: 'VS Code', cat: 'DESIGN & INFRA', level: 'ADVANCED', exp: '8 YRS', pct: 97, usage: 'Custom AST & LSP Extensions', icon: '<path d="M16.5 3.5L7.5 12l9 8.5 3.5-1.8V5.3L16.5 3.5zM4 8.2l3.5 3.8L4 15.8"/>' }
 ];
 
 const PROJECTS = [
@@ -31,25 +31,25 @@ const PROJECTS = [
         code: '01',
         title: 'KAPEHUB',
         cat: 'SPATIAL / WEBGL',
-        year: '',
+        year: '2025',
         subtitle: 'UI/UX — Mobile Application',
         thumb: 'assets/project/kapehub/kapehub.png',
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KINETIC+OS',
+        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KAPEHUB+MOBILE',
         screenshots: [
             {
                 src: 'assets/project/kapehub/kapehub.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+SPATIAL+CANVAS+ENGINE',
-                label: 'Spatial Canvas Engine'
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+KAPEHUB+DASHBOARD',
+                label: 'Menu Dashboard'
             },
             {
                 src: 'assets/project/kapehub/kapehub1.jpg',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+CRDT+MULTIPLAYER+SYNC',
-                label: 'CRDT Multiplayer Sync'
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+FAVOURITES+%26+CART',
+                label: 'Favourites & Cart'
             },
             {
                 src: 'assets/project/kapehub/kapehub2.png',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+120FPS+WEBGL2+PIPELINE',
-                label: '120fps WebGL2 Pipeline'
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+SWIFTUI+CHECKOUT',
+                label: 'SwiftUI Checkout Flow'
             }
         ],
         metrics: [
@@ -58,7 +58,7 @@ const PROJECTS = [
             { label: 'SYNC LATENCY', value: '12 ms' }
         ],
         breakdown: '— is a full-featured coffee ordering mobile app built with UI/UX from Figma and converted into SwiftUI. The goal was to design an end-to-end experience from browsing a curated menu to seamlessly placing an order while keeping the interface minimal and elegant. Features include a dashboard menu, a favourites system, cart management, and a smooth animated checkout flow. The design system was built in Figma first, then implemented natively in SwiftUI.',
-        stack: ['SwiftUI', 'UI/UX Design', 'Mobile'],
+        stack: ['SwiftUI', 'UI/UX Design', 'Mobile', 'Figma'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
@@ -66,35 +66,35 @@ const PROJECTS = [
         code: '02',
         title: 'SLEEPWISE MONITORING',
         cat: 'DESIGN INFRA',
-        year: '',
+        year: '2025',
         subtitle: 'Web & Mobile — Sleep Monitoring System',
-        thumb: 'assets/project/sleepwise/sleepwise1.png',
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+MONOLITH+STUDIO',
+        thumb: 'assets/project/sleepwise/Sleepwise1.png',
+        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=02+%2F%2F+SLEEPWISE+MONITORING',
         screenshots: [
             {
-                src: 'assets/project/sleepwise/sleepwise1.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMPONENT+TOKENS',
-                label: 'Component Tokens'
+                src: 'assets/project/sleepwise/Sleepwise1.png',
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+SLEEP+ANALYTICS+UI',
+                label: 'Sleep Analytics UI'
             },
             {
-                src: 'assets/project/sleepwise/sleepwise2.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DARK+MODE+MATRIX',
-                label: 'Dark Mode Matrix'
+                src: 'assets/project/sleepwise/Sleepwise2.png',
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+HEART+RATE+TELEMETRY',
+                label: 'Heart Rate Telemetry'
             },
             {
-                src: 'assets/project/sleepwise/sleepwise3.jpg',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ACCESSIBILITY+AUDIT',
-                label: 'Accessibility Audit'
+                src: 'assets/project/sleepwise/Sleepwise3.jpg',
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+SNORE+%26+MOTION+LOG',
+                label: 'Snore & Motion Log'
             },
             {
                 src: 'assets/project/sleepwise/Sleepwise4.jpg',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+DEVICE+ENCLOSURE+DESIGN',
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+DEVICE+ENCLOSURE',
                 label: 'Device Enclosure Design'
             },
             {
                 src: 'assets/project/sleepwise/Sleepwise5.jpg',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=05+%2F%2F+COMPONENT+LAYOUT',
-                label: 'Component Layout'
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=05+%2F%2F+RASPBERRY+PICO+SENSOR',
+                label: 'Raspberry Pico Sensor'
             },
             {
                 src: 'assets/project/sleepwise/Sleepwise6.jpg',
@@ -108,7 +108,7 @@ const PROJECTS = [
             { label: 'CORE BUNDLE', value: '8.9 KB' }
         ],
         breakdown: '— is a smart sleep tracking system that monitors sleep patterns, heart rate, body movement, and snoring to identify potential sleep irregularities. It provides useful insights into sleeping behavior through a user-friendly interface, helping users better understand their sleep quality and develop healthier sleeping habits.',
-        stack: ['Python', 'Raspberry Pico', 'Javascript', 'CSS'],
+        stack: ['Python', 'Raspberry Pico', 'JavaScript', 'CSS'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
@@ -116,30 +116,30 @@ const PROJECTS = [
         code: '03',
         title: 'SECURITY AWARENESS',
         cat: 'SYSTEMS / OS',
-        year: '',
+        year: '2026',
         subtitle: 'ISMS AWARENESS CAMPAIGN POSTERS',
-        thumb: 'assets/project/poster/poster1.png',
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+AETHER+ENGINE',
+        thumb: 'assets/project/poster/Poster1.png',
+        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=03+%2F%2F+ISMS+SECURITY+CAMPAIGN',
         screenshots: [
             {
-                src: 'assets/project/poster/poster1.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+FLAMEGRAPH+SCRUBBER',
-                label: 'Flamegraph Scrubber'
+                src: 'assets/project/poster/Poster1.png',
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+PHISHING+PREVENTION',
+                label: 'Phishing Prevention'
             },
             {
-                src: 'assets/project/poster/poster2.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+DISTRIBUTED+TRACE+LOG',
-                label: 'Distributed Trace Log'
+                src: 'assets/project/poster/Poster2.png',
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+PASSWORD+HYGIENE',
+                label: 'Password Hygiene'
             },
             {
-                src: 'assets/project/poster/poster3.jpg',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
-                label: 'P99 Latency Heatmap'
+                src: 'assets/project/poster/Poster3.jpg',
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+DATA+PRIVACY+INFOGRAPHIC',
+                label: 'Data Privacy Infographic'
             },
             {
-                src: 'assets/project/poster/poster4.png',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+P99+LATENCY+HEATMAP',
-                label: 'P99 Latency Heatmap'
+                src: 'assets/project/poster/Poster4.png',
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=04+%2F%2F+SOCIAL+MEDIA+CAMPAIGN',
+                label: 'Social Media Campaign'
             }
         ],
         metrics: [
@@ -148,33 +148,33 @@ const PROJECTS = [
             { label: 'LIGHTHOUSE', value: '100 / 100' }
         ],
         breakdown: '— A visual communication campaign designed to raise awareness of common cybersecurity threats in an approachable, non-technical way. The work included poster design, social media assets, and informational infographics.',
-        stack: ['Graphics Design', 'Campaign Poster', 'Cybersecurity Awareness'],
+        stack: ['Adobe Photoshop', 'Canva', 'Campaign Poster'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
     {
         code: '04',
         title: 'LIBRARY PORTAL',
-        cat: 'UI/UX / MOBILE APPLICATION',
-        year: '',
-        subtitle: 'UI/UX — Mobile Application',
-        thumb: 'assets/project/library/library.png',
-        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+NULL+PROTOCOL',
+        cat: 'SYSTEMS / OS',
+        year: '2024',
+        subtitle: 'UI/UX — Mobile & Web Application',
+        thumb: 'assets/project/library/Library.png',
+        fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=04+%2F%2F+LIBRARY+PORTAL',
         screenshots: [
             {
-                src: 'assets/project/library/library.png',
-                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+COMMAND+PALETTE+UI',
-                label: 'Command Palette UI'
+                src: 'assets/project/library/Library.png',
+                fallback: 'https://placehold.co/800x500/0d0d10/fafafa?text=01+%2F%2F+BOOK+CATALOG+SEARCH',
+                label: 'Book Catalog Search'
             },
             {
-                src: 'assets/project/library/library1.png',
-                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+SHA-256+KEY+VAULT',
-                label: 'SHA-256 Key Vault'
+                src: 'assets/project/library/Library1.png',
+                fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+RESERVATION+FLOW',
+                label: 'Reservation Flow'
             },
             {
                 src: 'assets/thumbnail-proj/project4-shot3.jpg',
-                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+EDGE+NODE+TOPOLOGY',
-                label: 'Edge Node Topology'
+                fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ADMIN+BORROW+LEDGER',
+                label: 'Admin Borrow Ledger'
             }
         ],
         metrics: [
@@ -183,15 +183,16 @@ const PROJECTS = [
             { label: 'UPTIME SLA', value: '99.99%' }
         ],
         breakdown: '— is a digital library management system that enables users to browse book collections, check availability and reservation status, and request book loans with specified borrowing and return dates. It also provides user and admin interfaces to streamline book reservations, borrowing records, and library transactions.',
-        stack: ['Figma', 'UI/UX Design', 'Mobile'],
+        stack: ['Figma', 'UI/UX Design', 'Mobile', 'HTML', 'CSS'],
         live: 'https://example.com',
         repo: 'https://github.com'
     },
+    /*
     {
         code: '05',
         title: 'VECTRA CAD',
         cat: 'SPATIAL / WEBGL',
-        year: '',
+        year: '2024',
         subtitle: 'Browser-Native Parametric Industrial Geometry Modeler',
         thumb: 'assets/thumbnail-proj/project5-thumb.jpg',
         fallbackThumb: 'https://placehold.co/800x500/0d0d10/fafafa?text=05+%2F%2F+VECTRA+CAD',
@@ -218,10 +219,11 @@ const PROJECTS = [
             { label: 'COLD START', value: '410 ms' }
         ],
         breakdown: 'Combined WebAssembly boolean mesh operations with custom GLSL wireframe/studio shaders to bring desktop-grade parametric CAD precision directly into the browser.',
-        stack: ['Figma', 'UI/UX Design', 'Mobile'],
+        stack: ['Figma', 'JavaScript', 'React'],
         live: 'https://example.com',
         repo: 'https://github.com'
     }
+    */
 ];
 
 const CAREER_LEDGER = [
@@ -240,7 +242,7 @@ const CAREER_LEDGER = [
         photos: [
             {
                 src: 'assets/intern/peza1.jpg',
-                fallback: 'https://placehold.co/900x560/0d0d10/fafafa?text=01+%2F%2F+DEVELOPMENT+WORKSTATION',
+                fallback: 'https://placehold.co/900x560/0d0d10/fafafa?text=01+%2F%2F+PEZA+DEVELOPMENT+WORKSTATION',
                 title: 'Philippines Economic Zone Authority (PEZA)',
                 desc: 'Building modular frontend components and testing responsive layouts during sprint week.',
                 date: 'PASAY'
@@ -268,61 +270,59 @@ const EDUCATION_JOURNEY = [
         period: '2022 — 2026',
         degree: 'B.S. in Information Technology',
         institution: 'Our Lady of Fatima University',
-        location: 'SINGAPORE · SG',
+        location: 'VALENZUELA · PH',
         badge: 'Valenzuela City',
-        summary: 'Specialized in Human-Computer Interaction, Distributed Systems, and Real-Time Computer Graphics.',
+        summary: 'Specialized in Human-Computer Interaction, Web Development, and Modern Software Engineering.',
         highlights: [
-            'Undergraduate Thesis: "Zero-Latency Spatial Graph Rendering via Instanced WebGL2 Shaders" — Awarded Best Computing Thesis.',
-            'Lead Frontend Architect for the University Systems & Software Engineering Guild (2016–2018).',
-            'Dean’s Honor List across 8 consecutive semesters.'
+            'Capstone Project: "SleepWise — Smart Sleep Tracking & Irregularity Monitoring System".',
+            'Active participant in College of Computer Studies (CCS) technical seminars & workshops.',
+            'Focused on UI/UX systems, full-stack web architecture, and database design.'
         ]
     },
     {
-        period: '2021-2022',
+        period: '2021 — 2022',
         degree: 'BS in Architecture',
         institution: 'Technological Institute of the Philippines',
-        location: 'SINGAPORE · SG',
+        location: 'QUEZON CITY · PH',
         badge: 'Quezon City',
-        summary: 'Researched tangible interfaces, algorithmic Swiss typography grids, and low-latency collaborative canvases.',
+        summary: 'Studied spatial composition, visual proportion, drafting precision, and structural design principles.',
         highlights: [
-            'Co-authored a workshop paper on deterministic UI state machines and micro-interaction physics.',
-            'Prototyped tactile multi-touch CAD wireframing tools with sub-16ms frame execution.'
+            'Developed a strong foundation in grid geometry, scale, and visual hierarchy applied to digital interfaces.',
+            'Completed architectural drafting and 3D spatial modeling studio coursework.'
         ]
     },
     {
         period: '2019 — 2021',
-        degree: 'ABM',
+        degree: 'Senior High School (ABM)',
         institution: 'Lawang Bato Senior High School',
-        location: 'QUEZON CITY · PH',
+        location: 'VALENZUELA · PH',
         badge: 'Valenzuela City',
-        summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
+        summary: 'Accountancy, Business, and Management track with emphasis on organizational systems and digital productivity.',
         highlights: [
-            'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
-            'Chief Layout & Systems Editor for the student science publication.'
+            'Applied analytical problem-solving and project planning across business simulation coursework.',
+            'Led visual layout and presentation design for group research defenses.'
         ]
     },
     {
         period: '2015 — 2019',
         degree: 'Junior High School',
-        institution: 'Lawang Bato High School',
-        location: 'QUEZON CITY · PH',
+        institution: 'Lawang Bato National High School',
+        location: 'VALENZUELA · PH',
         badge: 'Valenzuela City',
-        summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
+        summary: 'Secondary education with foundational coursework in mathematics, science, and information technology.',
         highlights: [
-            'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
-            'Chief Layout & Systems Editor for the student science publication.'
+            'Participated in school publication layout and creative arts activities.'
         ]
     },
     {
         period: '2009 — 2015',
         degree: 'Elementary School',
-        institution: 'Lawang Bato Elemntary School',
-        location: 'QUEZON CITY · PH',
+        institution: 'Lawang Bato Elementary School',
+        location: 'VALENZUELA · PH',
         badge: 'Valenzuela City',
-        summary: 'Foundational training in discrete mathematics, algorithmic problem-solving, and C/C++ systems programming.',
+        summary: 'Primary education building core analytical, creative, and collaborative skills.',
         highlights: [
-            'National Olympiad in Informatics finalist and regional collegiate programming competitor.',
-            'Chief Layout & Systems Editor for the student science publication.'
+            'Recognized for visual arts and academic consistency.'
         ]
     }
 ];
@@ -336,6 +336,7 @@ const CERT_VAULT = [
         title: 'Cisco Certified Support Technician Cybersecurity (CCST)',
         date: 'DEC 2025',
         featured: true,
+        verifyUrl: 'https://www.credly.com/badges/your-cisco-ccst-link',
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
         sha: 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
         summary: 'Validates foundational enterprise routing, switching, IP connectivity, network security fundamentals, and automated network programmability.'
@@ -346,6 +347,7 @@ const CERT_VAULT = [
         title: 'Lean Six Sigma Green Belt Certification',
         date: 'NOV 2025',
         featured: true,
+        verifyUrl: 'https://www.sixsigmacouncil.org/verify/your-green-belt-link',
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
         sha: '4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a',
         summary: 'Certifies advanced DMAIC methodology mastery, statistical process control, root-cause elimination, and cross-functional workflow optimization.'
@@ -356,6 +358,7 @@ const CERT_VAULT = [
         title: 'Information Technology Specialist - Python (ITS-P)',
         date: 'SEP 2025',
         featured: true,
+        verifyUrl: 'https://www.certiport.com/portal/pages/credentialverification.aspx',
         icon: '<path d="M12 3c-3 0-3 1.4-3 3v2h6v1H7c-2 0-3 1.3-3 3.5S5 16 7 16h1.5v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.4 0 2.5-1.1 2.5-2.5V6c0-1.6-1.2-3-3-3h-3z"/><circle cx="10.2" cy="5.5" r="0.7"/><path d="M12 21c3 0 3-1.4 3-3v-2H9v-1h8c2 0 3-1.3 3-3.5S19 8 17 8h-1.5v2.2c0-1.6-1.3 2.8-3 2.8h-4C7.1 13 6 14.1 6 15.5V18c0 1.6 1.2 3 3 3h3z"/><circle cx="13.8" cy="18.5" r="0.7"/>',
         sha: 'ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d',
         summary: 'Validates object-oriented Python architecture, asynchronous concurrency, data structures, and automated testing pipelines.'
@@ -366,6 +369,7 @@ const CERT_VAULT = [
         title: 'Cisco: Introduction to Cybersecurity',
         date: 'AUG 2025',
         featured: true,
+        verifyUrl: 'https://www.credly.com/badges/your-cisco-cybersecurity-link',
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
         sha: '7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451',
         summary: 'Certifies security operations center (SOC) monitoring, threat telemetry analysis, incident response, and network intrusion defense.'
@@ -376,6 +380,7 @@ const CERT_VAULT = [
         title: 'Lean Six Sigma Yellow Belt Certification',
         date: 'JUN 2025',
         featured: true,
+        verifyUrl: 'https://www.sixsigmacouncil.org/verify/your-yellow-belt-link',
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
         sha: '9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08',
         summary: 'Demonstrates applied Lean waste reduction, value-stream mapping, Kaizen continuous improvement, and data-driven quality assurance.'
@@ -386,6 +391,7 @@ const CERT_VAULT = [
         title: 'IT Information Technology Specialist: Networking',
         date: 'MAY 2025',
         featured: true,
+        verifyUrl: 'https://www.certiport.com/portal/pages/credentialverification.aspx',
         icon: '<circle cx="12" cy="5.5" r="2.2"/><circle cx="5.5" cy="18" r="2.2"/><circle cx="18.5" cy="18" r="2.2"/><path d="M12 7.7v4.3M12 12l-5.2 4.3M12 12l5.2 4.3"/>',
         sha: '2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae',
         summary: 'Validates multi-subnet topology design, VLAN segmentation, DNS/BGP routing protocols, and high-availability network troubleshooting.'
@@ -396,6 +402,7 @@ const CERT_VAULT = [
         title: 'Cisco: Networking Devices and Initial Configuration',
         date: 'OCT 2024',
         featured: true,
+        verifyUrl: 'https://www.credly.com/badges/your-cisco-networking-devices-link',
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
         sha: '4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce',
         summary: 'Certifies software-defined networking, REST API automation, infrastructure-as-code workflows, and Cisco platform programmability.'
@@ -406,6 +413,7 @@ const CERT_VAULT = [
         title: 'Lean Six Sigma White Belt Certification',
         date: 'AUG 2024',
         featured: true,
+        verifyUrl: 'https://www.sixsigmacouncil.org/verify/your-white-belt-link',
         icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H20"/><path d="M9.5 12h5"/>',
         sha: '6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b',
         summary: 'Validates core Lean principles, SIPOC process mapping, defect prevention, and structured problem-solving across delivery teams.'
@@ -416,6 +424,7 @@ const CERT_VAULT = [
         title: 'Cisco: Networking Devices and Basic Configuration',
         date: 'JUL 2024',
         featured: false,
+        verifyUrl: 'https://www.credly.com/badges/your-cisco-basic-config-link',
         icon: '<path d="M4 15v-2M7.2 15v-4.5M10.4 15V8M13.6 15V8M16.8 15v-4.5M20 15v-2"/><path d="M5.5 18.5c4.2 1.8 8.8 1.8 13 0"/>',
         sha: '8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4',
         summary: 'Certifies hands-on configuration of enterprise VLANs, inter-VLAN routing, STP redundancy, and secure wireless LAN controllers.'
@@ -423,22 +432,24 @@ const CERT_VAULT = [
     {
         id: 'GOOG-GENAI-2025-1108',
         issuer: 'OLFU-CCS',
-        title: 'Al Imperatives and Risk, Quantum Computing, and Automated Business and Multimedia Augmentation',
+        title: 'AI Imperatives and Risk, Quantum Computing, and Automated Business and Multimedia Augmentation',
         date: 'APR 2025',
         featured: false,
-        icon: '<path d="M19.5 12.2c0-.6-.1-1.1-.2-1.7H12v3.3h4.2c-.2 1-.8 1.9-1.7 2.5v2.1h2.7c1.6-1.5 2.3-3.6 2.3-6.2z"/><path d="M12 20c2.3 0 4.2-.8 5.6-2.1l-2.7-2.1c-.8.5-1.7.8-2.9.8-2.2 0-4.1-1.5-4.8-3.5H4.4v2.2C5.8 18.1 8.7 20 12 20z"/><path d="M7.2 13.1c-.2-.5-.3-1.1-.3-1.6s.1-1.1.3-1.6V7.7H4.4C3.8 8.9 3.5 10.4 3.5 12s.3 3.1.9 4.3l2.8-2.2z"/><path d="M12 6.8c1.2 0 2.4.4 3.2 1.3l2.4-2.4C16.2 4.3 14.3 3.5 12 3.5c-3.3 0-6.2 1.9-7.6 4.7l2.8 2.2c.7-2 2.6-3.6 4.8-3.6z"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-01',
+        icon: COLLEGE_CERT_ICON,
         sha: '315f5bdb76d078c43b8ac0064e4a0164612b1fce77c869345bfc94c75894edd3',
         summary: 'Demonstrates strategic and architectural command of enterprise generative AI workflows, foundation model grounding, and safe deployment.'
     },
     {
         id: 'AWS-SAP-2024-7745',
         issuer: 'OLFU-CCS',
-        title: 'Al Trust, Risk and Security Management and Sustainable Technology',
+        title: 'AI Trust, Risk and Security Management and Sustainable Technology',
         date: 'AUG 2024',
         featured: false,
-        icon: '<path d="M4 15.5c4.5 3 11.5 3 16 0"/><path d="M18.5 13.5l2 1.8-1.5 2.2"/><path d="M7.5 11V7.5l4.5-2.5 4.5 2.5V11"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-02',
+        icon: COLLEGE_CERT_ICON,
         sha: '2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3',
-        summary: 'Validates principal-level architectural proficiency in fault-tolerant, multi-region distributed cloud infrastructure and zero-trust security.'
+        summary: 'Validates architectural proficiency in fault-tolerant, multi-region distributed cloud infrastructure and zero-trust security.'
     },
     {
         id: 'FIGMA-DS-2024-5109',
@@ -446,9 +457,10 @@ const CERT_VAULT = [
         title: 'Improving Communication Skills and Learning Artificial Intelligence',
         date: 'JUN 2024',
         featured: false,
-        icon: '<path d="M9.5 3.5h2.5v5H9.5a2.5 2.5 0 0 1 0-5zM12 3.5h2.5a2.5 2.5 0 0 1 0 5H12v-5zM9.5 8.5H12v5H9.5a2.5 2.5 0 0 1 0-5zM14.5 8.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9.5 13.5H12V16a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1 2.5-2.5z"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-03',
+        icon: COLLEGE_CERT_ICON,
         sha: '19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7',
-        summary: 'Certifies multi-mode token governance, automated Figma REST API pipelines, and cross-platform UI parity.'
+        summary: 'Certifies effective technical communication and applied artificial intelligence foundations.'
     },
     {
         id: 'MS-DP900-2024-9930',
@@ -456,9 +468,10 @@ const CERT_VAULT = [
         title: 'Unlocking Potential: AI Risk Management and Cloud Platforms',
         date: 'MAR 2024',
         featured: false,
-        icon: '<rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-04',
+        icon: COLLEGE_CERT_ICON,
         sha: '4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5',
-        summary: 'Validates relational data modeling, high-availability SQL Server indexing, and cloud analytical storage pipelines.'
+        summary: 'Validates cloud analytical storage pipelines and AI governance frameworks.'
     },
     {
         id: 'APPLE-SWIFT-2023-6204',
@@ -466,17 +479,19 @@ const CERT_VAULT = [
         title: 'Empowering Industries: Sustainable And Industry Cloud Platforms',
         date: 'DEC 2023',
         featured: false,
-        icon: '<rect x="5" y="3.5" width="14" height="17" rx="3"/><path d="M10 17.5h4"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-05',
+        icon: COLLEGE_CERT_ICON,
         sha: '4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8',
-        summary: 'Certifies declarative SwiftUI view lifecycles, fluid gesture physics, and native iOS/macOS interface craft.'
+        summary: 'Certifies cloud-native enterprise architectures and sustainable computing practices.'
     },
     {
         id: 'GOOGLE-UX-2023-4187',
         issuer: 'OLFU-CCS',
-        title: 'Empowering Industries: Sustainable And Industry Cloud Platforms',
+        title: 'Digital Product Design & Modern Web Standards',
         date: 'AUG 2023',
         featured: false,
-        icon: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8.5 9.5v10"/>',
+        verifyUrl: 'https://example.com/verify/olfu-ccs-cert-06',
+        icon: COLLEGE_CERT_ICON,
         sha: '6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918',
         summary: 'Recognizes end-to-end user research, wireframing, usability testing, and Swiss typographic grid systems.'
     }
@@ -485,11 +500,6 @@ const CERT_VAULT = [
 /* ========================================================================
    5. SECTION 01: TWO-PICTURE DELAYED PIECE-BY-PIECE MOSAIC DISSOLVE
    ======================================================================== */
-// Preview URLs active so you can visualize the transition immediately.
-// Replace these two paths with your own files (e.g. 'assets/profile/front-picture.jpg' & 'assets/profile/my-picture.jpg'):
-const ABOUT_FIRST_PICTURE_PATH = 'assets/profile/yuta1.jpg';
-const ABOUT_MY_PICTURE_PATH = 'assets/profile/profile.jpg';
-
 const aboutPortraitStage = document.getElementById('about-portrait-stage');
 const aboutPortraitImg = document.getElementById('about-portrait-img');
 const aboutFrontImg = document.getElementById('about-front-img');
@@ -502,13 +512,6 @@ let mosaicTransitionStart = 0;
 let mosaicAnimating = false;
 let frontCoverBuffer = null;
 
-if (aboutFrontImg && ABOUT_FIRST_PICTURE_PATH) {
-    aboutFrontImg.src = ABOUT_FIRST_PICTURE_PATH;
-}
-if (aboutPortraitImg && ABOUT_MY_PICTURE_PATH) {
-    aboutPortraitImg.src = ABOUT_MY_PICTURE_PATH;
-}
-
 function buildFrontCoverBuffer() {
     if (!loupeCanvas || !aboutFrontImg || !aboutFrontImg.complete || !aboutFrontImg.naturalWidth) return false;
     const w = loupeCanvas.width;
@@ -518,7 +521,6 @@ function buildFrontCoverBuffer() {
     off.height = h;
     const octx = off.getContext('2d');
 
-    // Cover-fit crop matching CSS object-fit: cover
     const iw = aboutFrontImg.naturalWidth;
     const ih = aboutFrontImg.naturalHeight;
     const scale = Math.max(w / iw, h / ih);
@@ -550,7 +552,6 @@ function initMosaicTiles() {
     mosaicTiles = [];
     for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
-            // Diagonal cascade + organic jitter so pieces dissolve one by one
             const diagOrder = (c / cols) * 0.55 + (r / rows) * 0.45;
             const jitter = (Math.random() - 0.5) * 0.24;
             const delayNorm = Math.max(0, Math.min(0.82, diagOrder + jitter));
@@ -564,7 +565,8 @@ function initMosaicTiles() {
                 duration: 520 + Math.random() * 260,
                 driftX: (Math.random() - 0.35) * 14 * renderScale,
                 driftY: (-6 - Math.random() * 12) * renderScale,
-                rot: (Math.random() - 0.5) * 0.28
+                rot: (Math.random() - 0.5) * 0.28,
+                flickerPhase: Math.random() * Math.PI * 2
             });
         }
     }
@@ -601,10 +603,9 @@ function togglePortraitTransition() {
     clearTimeout(portraitDelayTimer);
     const statusLabel = document.getElementById('loupe-biometric');
     if (statusLabel) {
-        statusLabel.textContent = 'HOLD // 0.95S';
+        statusLabel.textContent = 'HOLD // 0.55S';
     }
 
-    // Longer deliberate delay before piece-by-piece tile dissolve begins
     portraitDelayTimer = setTimeout(() => {
         showingSecondPortrait = !showingSecondPortrait;
         const hasBuffer = frontCoverBuffer || buildFrontCoverBuffer();
@@ -625,7 +626,7 @@ function togglePortraitTransition() {
                 aboutPortraitImg.style.transform = 'scale(1)';
                 aboutPortraitImg.style.filter = 'blur(0px) contrast(102%)';
             }
-            if (statusLabel) statusLabel.textContent = 'FRAME 02';
+            if (statusLabel) statusLabel.textContent = 'Annyeong Haseyo!';
         } else {
             if (!hasBuffer && aboutFrontImg) {
                 aboutFrontImg.style.opacity = '1';
@@ -634,9 +635,9 @@ function togglePortraitTransition() {
                 aboutPortraitImg.style.transform = 'scale(1.03)';
                 aboutPortraitImg.style.filter = 'blur(3px) contrast(96%)';
             }
-            if (statusLabel) statusLabel.textContent = 'FRAME 01';
+            if (statusLabel) statusLabel.textContent = 'Kon\'nichiwa!';
         }
-    }, 950);
+    }, 550);
 }
 
 function renderXrayLoupePortrait(elapsedSec) {
@@ -662,11 +663,12 @@ function renderXrayLoupePortrait(elapsedSec) {
             if (rawT < 1) anyStillMoving = true;
         }
 
-        // Cubic ease-out per piece
         const eased = 1 - Math.pow(1 - rawT, 3);
-        // When showingSecondPortrait is true, pieces dissolve away (1 -> 0); when false, pieces reassemble (0 -> 1)
         const progress = showingSecondPortrait ? eased : (1 - eased);
-        const alpha = 1 - progress;
+        const flicker = !showingSecondPortrait && rawT < 0.72
+            ? 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(dtSinceStart / 28 + tile.flickerPhase))
+            : 1;
+        const alpha = (1 - progress) * flicker;
 
         if (alpha <= 0.01) continue;
 
@@ -686,15 +688,6 @@ function renderXrayLoupePortrait(elapsedSec) {
             tile.x, tile.y, tile.w, tile.h,
             -tile.w * 0.5, -tile.h * 0.5, tile.w + 0.4, tile.h + 0.4
         );
-
-        // Subtle architectural hairline border as each piece detaches
-        if (progress > 0.03 && progress < 0.95) {
-            ctx.strokeStyle = isNoir
-                ? `rgba(249, 249, 248, ${(0.28 * alpha).toFixed(3)})`
-                : `rgba(9, 9, 11, ${(0.28 * alpha).toFixed(3)})`;
-            ctx.lineWidth = 0.75;
-            ctx.strokeRect(-tile.w * 0.5, -tile.h * 0.5, tile.w, tile.h);
-        }
 
         ctx.restore();
     }
@@ -746,7 +739,8 @@ function refreshTelemetryClock() {
 }
 
 function syncDockActiveState() {
-    const sections = ['about', 'stack', 'work', 'resume', 'contact'];
+    const sections = ['about', 'stack', 'work', 'experience', 'certifications', 'resume', 'contact'];
+    const dockSections = ['about', 'stack', 'work', 'resume', 'contact'];
     const scrollMid = window.scrollY + window.innerHeight * 0.42;
     let currentId = '';
     for (const id of sections) {
@@ -756,7 +750,8 @@ function syncDockActiveState() {
         }
     }
     document.querySelectorAll('.dock-item[data-section-link]').forEach(link => {
-        link.classList.toggle('is-active', link.getAttribute('data-section-link') === currentId);
+        const linkId = link.getAttribute('data-section-link');
+        link.classList.toggle('is-active', dockSections.includes(currentId) && linkId === currentId);
     });
 }
 
@@ -781,7 +776,7 @@ function triggerToast(message) {
 }
 
 function copyEmailAddress() {
-    const email = 'hello@alexvance.dev';
+    const email = 'edricklamsbongay@gmail.com';
     const temp = document.createElement('textarea');
     temp.value = email;
     temp.style.position = 'fixed';
@@ -800,7 +795,7 @@ function copyEmailAddress() {
             copyPill.textContent = 'COPY ADDRESS ⎘';
         }, 2000);
     }
-    triggerToast('COPIED HELLO@ALEXVANCE.DEV');
+    triggerToast('COPIED EDRICKLAMSBONGAY@GMAIL.COM');
 }
 
 /* ========================================================================
@@ -962,12 +957,12 @@ function initFloatingAppConstellation() {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'floating-app-icon';
-        btn.setAttribute('aria-label', `${node.name} (${node.pct}%)`);
+        btn.setAttribute('aria-label', node.name);
 
         const flipClass = anchor.ax > 0.76 ? 'flip-left' : '';
         btn.innerHTML = `
             <svg viewBox="0 0 24 24" aria-hidden="true">${node.icon}</svg>
-            <span class="icon-tooltip-pill ${flipClass}">${node.name} · ${node.pct}%</span>
+            <span class="icon-tooltip-pill ${flipClass}">${node.name}</span>
         `;
 
         btn.addEventListener('click', () => {
@@ -1100,46 +1095,18 @@ function renderStackBento() {
         : STACK_NODES.filter(n => n.cat === activeStackFilter);
 
     grid.innerHTML = filtered.map(node => {
-        const filledCount = Math.round(node.pct / 10);
-        const segments = Array.from({ length: 10 }, (_, idx) =>
-            `<span class="${idx < filledCount ? 'is-filled' : ''}"></span>`
-        ).join('');
-
         return `
             <article id="bento-card-${node.id}" class="stack-bento-card" style="cursor: pointer;">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem;">
-                        <div style="width: 38px; height: 38px; border-radius: 0.65rem; border: 1px solid var(--hairline); display: flex; align-items: center; justify-content: center;">
-                            <svg viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${node.icon}</svg>
-                        </div>
-                        <div>
-                            <h3 style="font-size: 1.05rem; font-weight: 700;">${node.name}</h3>
-                            <div class="font-mono" style="font-size: 0.63rem; color: var(--ink-tertiary);">${node.cat}</div>
-                        </div>
-                    </div>
-                    <span class="font-mono" style="font-size: 0.68rem; font-weight: 600;">${node.exp} · ${node.pct}%</span>
+                <div class="stack-bento-icon">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${node.icon}</svg>
                 </div>
-
-                <div class="seg-bar">${segments}</div>
-
-                <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding-top: 0.45rem; border-top: 1px solid var(--hairline);" class="font-mono">
-                    <span style="font-size: 0.64rem; color: var(--ink-secondary);">${node.usage}</span>
-                    <button type="button" class="filter-work-btn font-mono" data-tech="${node.name}" style="background: none; border: none; font-size: 0.65rem; font-weight: 600; color: var(--ink-primary); cursor: pointer; white-space: nowrap;">
-                        FILTER WORK ↗
-                    </button>
+                <div style="min-width: 0; max-width: 100%;">
+                    <h3 style="font-size: 0.86rem; font-weight: 800; color: var(--ink-primary); letter-spacing: -0.02em; line-height: 1.2;">${node.name}</h3>
+                    <div class="font-mono" style="font-size: 0.54rem; color: var(--ink-secondary); margin-top: 0.18rem; letter-spacing: 0.04em;">${node.level}</div>
                 </div>
             </article>
         `;
     }).join('');
-
-    grid.querySelectorAll('.filter-work-btn').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const tech = btn.getAttribute('data-tech');
-            filterWorkByTech(tech);
-            document.getElementById('work').scrollIntoView({ behavior: 'smooth' });
-        });
-    });
 
     grid.querySelectorAll('.stack-bento-card').forEach(card => {
         card.addEventListener('click', () => {
@@ -1191,7 +1158,7 @@ function renderProjectsIndex() {
         const row = document.createElement('article');
         row.className = 'project-row';
         row.innerHTML = `
-            <div class="font-mono" style="font-size: 0.74rem; color: var(--ink-tertiary);">${proj.code} // ${proj.year}</div>
+            <div class="font-mono" style="font-size: 0.74rem; color: var(--ink-tertiary);">${proj.code} //</div>
             <div>
                 <h3 style="font-size: clamp(1.32rem, 2.3vw, 1.9rem); font-weight: 800; letter-spacing: -0.025em;">
                     ${proj.title}
@@ -1284,7 +1251,7 @@ function openProjectDrawer(proj) {
     activeDrawerShotIdx = 0;
     drawerShotHoverPaused = false;
 
-    document.getElementById('drawer-code').textContent = `CASE STUDY // ${proj.code} (${proj.year})`;
+    document.getElementById('drawer-code').textContent = `PROJECT // ${proj.code}`;
     document.getElementById('drawer-title').textContent = proj.title;
     document.getElementById('drawer-subtitle').textContent = proj.subtitle;
     document.getElementById('drawer-breakdown').textContent = proj.breakdown;
@@ -1315,16 +1282,6 @@ function openProjectDrawer(proj) {
             startDrawerShotAutoCycle();
         });
     });
-
-    const drawerMetricsEl = document.getElementById('drawer-metrics');
-    if (drawerMetricsEl) {
-        drawerMetricsEl.innerHTML = proj.metrics.map(m => `
-            <div>
-                <div class="font-mono" style="font-size: 0.63rem; color: var(--ink-tertiary);">${m.label}</div>
-                <strong style="font-size: 1.32rem; font-weight: 800;">${m.value}</strong>
-            </div>
-        `).join('');
-    }
 
     document.getElementById('drawer-tags').innerHTML = proj.stack.map(s => `
         <span class="font-mono" style="font-size: 0.68rem; padding: 0.34rem 0.72rem; border-radius: 9999px; border: 1px solid var(--hairline); background: var(--bg-canvas);">${s}</span>
@@ -1386,10 +1343,7 @@ function openInternLightbox(idx) {
 
     const lbImg = document.getElementById('intern-lb-img');
     setImageWithFallback(lbImg, item.src, item.fallback, item.title);
-    document.getElementById('intern-lb-counter').textContent = `FIELD LOG // 0${activeInternPhotoIdx + 1} OF 0${photos.length}`;
-    document.getElementById('intern-lb-title').textContent = item.title;
-    document.getElementById('intern-lb-desc').textContent = item.desc;
-    document.getElementById('intern-lb-date').textContent = item.date;
+    document.getElementById('intern-lb-counter').textContent = 'DOCUMENTATION';
 
     document.getElementById('intern-lightbox-layer').classList.add('is-open');
     document.body.style.overflow = 'hidden';
@@ -1411,7 +1365,7 @@ function setTrajectoryTab(tab) {
     if (tab === 'EDUCATION') {
         stopInternAutoCycle();
         heading.textContent = 'Education';
-        sub.innerHTML = '2010 — 2018<br>ACADEMIC &amp; RESEARCH MILESTONES';
+        sub.innerHTML = '2009 — 2026<br>ACADEMIC &amp; DESIGN MILESTONES';
     } else {
         heading.textContent = 'Experience';
         sub.innerHTML = 'INTERNSHIP EXPERIENCE<br>FIELD LOGS &amp; DOCUMENTATION';
@@ -1426,34 +1380,22 @@ function renderCareerLedger() {
         container.innerHTML = `
             <div class="edu-timeline ledger-animate-in">
                 ${EDUCATION_JOURNEY.map((edu, idx) => {
-                    const open = idx === 0;
+                    const indexCode = String(idx + 1).padStart(2, '0');
                     return `
-                        <article class="edu-node-card ${open ? 'is-expanded' : ''}">
+                        <article class="edu-node-card">
                             <span class="edu-node-dot" aria-hidden="true"></span>
-                            <button type="button" class="career-trigger" aria-expanded="${open}">
+                            <div class="career-trigger" style="cursor: default; padding: 1.45rem 0.25rem;">
                                 <div>
-                                    <div class="font-mono" style="font-size: 0.68rem; color: var(--ink-tertiary);">${edu.period} · ${edu.location}</div>
-                                    <h3 style="font-size: 1.22rem; font-weight: 700; margin-top: 0.2rem;">
-                                        ${edu.degree} — <span style="color: var(--ink-secondary);">${edu.institution}</span>
+                                    <div class="font-mono" style="font-size: 0.68rem; color: var(--ink-tertiary); letter-spacing: 0.04em;">${indexCode} // ${edu.period}</div>
+                                    <h3 style="font-size: 1.18rem; font-weight: 700; letter-spacing: -0.02em; margin-top: 0.28rem;">
+                                        ${edu.degree} <span style="color: var(--ink-tertiary); font-weight: 400;">/</span> <span style="color: var(--ink-secondary); font-weight: 500;">${edu.institution}</span>
                                     </h3>
                                 </div>
                                 <div style="display: flex; align-items: center; gap: 0.85rem;">
-                                    <span class="font-mono" style="font-size: 0.66rem; padding: 0.3rem 0.68rem; border-radius: 9999px; border: 1px solid var(--hairline); background: var(--bg-canvas);">
+                                    <span class="font-mono" style="font-size: 0.65rem; padding: 0.28rem 0.72rem; border-radius: 9999px; border: 1px solid var(--hairline); background: var(--bg-surface); color: var(--ink-secondary);">
                                         ${edu.badge}
                                     </span>
-                                    <span class="career-sign font-mono" style="font-size: 1.05rem; font-weight: 600;">${open ? '−' : '+'}</span>
                                 </div>
-                            </button>
-                            <div class="career-panel" style="display: ${open ? 'block' : 'none'};">
-                                <p style="font-size: 0.9rem; color: var(--ink-secondary); margin-bottom: 0.85rem;">${edu.summary}</p>
-                                <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.45rem;">
-                                    ${edu.highlights.map(h => `
-                                        <li style="display: flex; gap: 0.6rem; font-size: 0.85rem; color: var(--ink-secondary);">
-                                            <span class="font-mono" style="color: var(--ink-primary);">—</span>
-                                            <span>${h}</span>
-                                        </li>
-                                    `).join('')}
-                                </ul>
                             </div>
                         </article>
                     `;
@@ -1463,19 +1405,19 @@ function renderCareerLedger() {
     } else {
         container.innerHTML = `<div class="ledger-animate-in">${CAREER_LEDGER.map((item, idx) => {
             const open = idx === 0;
+            const indexCode = String(idx + 1).padStart(2, '0');
             const galleryHtml = item.photos && item.photos.length ? `
-                <div style="margin-top: 1.15rem; padding-top: 0.95rem; border-top: 1px solid var(--hairline);">
+                <div style="margin-top: 1.35rem; padding-top: 1.1rem; border-top: 1px solid var(--hairline);">
                     <div style="display: flex; justify-content: space-between; align-items: center;" class="font-mono">
-                        <span style="font-size: 0.63rem; color: var(--ink-tertiary);">DOCUMENTATION </span>
-                        <span style="font-size: 0.61rem; color: var(--ink-tertiary);">CLICK TO VIEW ⤢</span>
+                        <span style="font-size: 0.63rem; color: var(--ink-tertiary); letter-spacing: 0.05em;"> DOCUMENTATION</span>
+                        <span style="font-size: 0.61rem; color: var(--ink-tertiary);">CLICK TO EXPAND ⤢</span>
                     </div>
 
                     <div id="intern-gallery-strip" class="intern-gallery-strip">
                         ${item.photos.map((photo, pIdx) => `
                             <button type="button" class="intern-photo-card ${pIdx === 0 ? 'is-active-frame' : ''}" data-intern-photo="${pIdx}" aria-label="View ${photo.title}">
                                 <img src="${photo.src}" alt="${photo.title}" onerror="this.onerror=null; this.src='${photo.fallback}';">
-                                <div class="intern-photo-caption">
-                                    <span>0${pIdx + 1} // ${photo.title.toUpperCase()}</span>
+                                <div class="intern-photo-caption" style="justify-content: flex-end;">
                                     <span>⤢</span>
                                 </div>
                             </button>
@@ -1485,27 +1427,27 @@ function renderCareerLedger() {
             ` : '';
 
             return `
-                <article class="career-item">
+                <article class="career-item ${open ? 'is-expanded' : ''}">
                     <button type="button" class="career-trigger" aria-expanded="${open}">
                         <div>
-                            <div class="font-mono" style="font-size: 0.68rem; color: var(--ink-tertiary);">${item.period} · ${item.location}</div>
-                            <h3 style="font-size: 1.22rem; font-weight: 700; margin-top: 0.2rem;">
-                                ${item.role} — <span style="color: var(--ink-secondary);">${item.org}</span>
+                            <div class="font-mono" style="font-size: 0.68rem; color: var(--ink-tertiary); letter-spacing: 0.04em;">${indexCode} // ${item.period} · ${item.location}</div>
+                            <h3 style="font-size: 1.24rem; font-weight: 700; letter-spacing: -0.02em; margin-top: 0.28rem;">
+                                ${item.role} <span style="color: var(--ink-tertiary); font-weight: 400;">/</span> <span style="color: var(--ink-secondary); font-weight: 500;">${item.org}</span>
                             </h3>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.85rem;">
-                            <span class="font-mono" style="font-size: 0.66rem; padding: 0.3rem 0.68rem; border-radius: 9999px; border: 1px solid var(--hairline); background: var(--bg-canvas);">
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <span class="font-mono" style="font-size: 0.65rem; padding: 0.3rem 0.75rem; border-radius: 9999px; border: 1px solid var(--hairline); background: var(--bg-surface); color: var(--ink-secondary);">
                                 ${item.metric}
                             </span>
-                            <span class="career-sign font-mono" style="font-size: 1.05rem; font-weight: 600;">${open ? '−' : '+'}</span>
+                            <span class="career-sign career-toggle-pill font-mono">${open ? '−' : '+'}</span>
                         </div>
                     </button>
                     <div class="career-panel" style="display: ${open ? 'block' : 'none'};">
-                        <p style="font-size: 0.9rem; color: var(--ink-secondary); margin-bottom: 0.85rem;">${item.summary}</p>
-                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.45rem;">
+                        <p style="font-size: 0.92rem; color: var(--ink-secondary); margin-bottom: 1rem; max-width: 66ch; line-height: 1.65;">${item.summary}</p>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
                             ${item.logs.map(l => `
-                                <li style="display: flex; gap: 0.6rem; font-size: 0.85rem; color: var(--ink-secondary);">
-                                    <span class="font-mono" style="color: var(--ink-primary);">—</span>
+                                <li style="display: flex; gap: 0.7rem; font-size: 0.86rem; color: var(--ink-secondary); line-height: 1.55;">
+                                    <span class="font-mono" style="color: var(--ink-tertiary);">—</span>
                                     <span>${l}</span>
                                 </li>
                             `).join('')}
@@ -1517,7 +1459,7 @@ function renderCareerLedger() {
         }).join('')}</div>`;
     }
 
-    container.querySelectorAll('.career-trigger').forEach(trigger => {
+    container.querySelectorAll('button.career-trigger').forEach(trigger => {
         trigger.addEventListener('click', () => {
             const card = trigger.closest('.career-item, .edu-node-card');
             const panel = card.querySelector('.career-panel');
@@ -1549,13 +1491,8 @@ function renderCareerLedger() {
 
 function openCertVerifyModal(cert) {
     if (!cert) return;
-    document.getElementById('vault-modal-issuer').textContent = cert.issuer;
-    document.getElementById('vault-modal-title').textContent = cert.title;
-    document.getElementById('vault-modal-id').textContent = cert.id;
-    document.getElementById('vault-modal-date').textContent = cert.date;
-    document.getElementById('vault-modal-sha').textContent = cert.sha;
-    document.getElementById('vault-modal-summary').textContent = cert.summary;
-    document.getElementById('vault-modal-layer').classList.add('is-open');
+    const targetUrl = cert.verifyUrl || 'https://www.certiport.com/portal/pages/credentialverification.aspx';
+    window.open(targetUrl, '_blank', 'noopener,noreferrer');
 }
 
 function openCertArchiveDrawer() {
@@ -1605,14 +1542,12 @@ function renderVaultCards() {
     const featuredCerts = CERT_VAULT.filter(c => c.featured);
     const captionEl = document.getElementById('cert-vault-caption');
     const viewMoreBtn = document.getElementById('view-more-certs-btn');
-    const formattedFeatured = String(featuredCerts.length).padStart(2, '0');
-    const formattedTotal = String(CERT_VAULT.length).padStart(2, '0');
     if (captionEl) {
-        captionEl.textContent = `MY CERTIFICATES...`;
+        captionEl.textContent = `SHOWING 0${featuredCerts.length} FEATURED OF ${CERT_VAULT.length} VERIFIED CERTIFICATES`;
     }
     if (viewMoreBtn) {
         const labelSpan = viewMoreBtn.querySelector('span');
-        if (labelSpan) labelSpan.textContent = `VIEW MORE`;
+        if (labelSpan) labelSpan.textContent = `VIEW MORE CERTIFICATES [${CERT_VAULT.length}]`;
     }
 
     grid.innerHTML = featuredCerts.map((cert) => {
@@ -1778,9 +1713,12 @@ window.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Portrait cursor hover -> minimalist slant dissolve toggle between 1st and 2nd picture
+    // Portrait cursor hover / click -> mosaic dissolve toggle between 1st and 2nd picture
     if (aboutPortraitStage) {
         aboutPortraitStage.addEventListener('mouseenter', () => {
+            togglePortraitTransition();
+        });
+        aboutPortraitStage.addEventListener('click', () => {
             togglePortraitTransition();
         });
     }
@@ -1815,22 +1753,23 @@ window.addEventListener('DOMContentLoaded', () => {
         document.getElementById('noir-invert-label').textContent = isNoir ? 'LIGHT' : 'DARK';
     });
 
-    // Bottom dock APPS [20] -> Scroll to hero & scatter/pulse floating apps
-    document.getElementById('dock-apps-trigger').addEventListener('click', () => {
-        triggerFloatingAppsWave(true);
-    });
+    // Bottom Dock APPS [20] scatter & wave trigger
+    const dockAppsTrigger = document.getElementById('dock-apps-trigger');
+    if (dockAppsTrigger) {
+        dockAppsTrigger.addEventListener('click', () => {
+            triggerFloatingAppsWave(true);
+        });
+    }
 
-    // Stack filter tabs
+    // Section 02: Skills & Stack category filter tabs
     document.querySelectorAll('[data-stack-filter]').forEach(btn => {
-        btn.addEventListener('click', () => setStackFilter(btn.getAttribute('data-stack-filter')));
+        btn.addEventListener('click', () => {
+            const cat = btn.getAttribute('data-stack-filter');
+            setStackFilter(cat);
+        });
     });
 
-    // Trajectory (Work Experience / Education Journey) switcher tabs
-    document.querySelectorAll('[data-trajectory-tab]').forEach(btn => {
-        btn.addEventListener('click', () => setTrajectoryTab(btn.getAttribute('data-trajectory-tab')));
-    });
-
-    // Work filter tabs
+    // Section 03: Selected Work category filter tabs
     document.querySelectorAll('[data-work-filter]').forEach(btn => {
         btn.addEventListener('click', () => {
             activeWorkTech = null;
@@ -1841,24 +1780,219 @@ window.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Full-Screen Resume PDF Modal
+    // Section 04: Experience / Education Journey tabs
+    document.querySelectorAll('[data-trajectory-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const tab = btn.getAttribute('data-trajectory-tab');
+            setTrajectoryTab(tab);
+        });
+    });
+
+    // Section 03: Case Study Drawer close & backdrop listeners
+    const caseDrawerLayer = document.getElementById('case-drawer-layer');
+    const drawerCloseBtn = document.getElementById('drawer-close');
+    const drawerShotStrip = document.getElementById('drawer-shot-strip');
+    if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeProjectDrawer);
+    if (caseDrawerLayer) {
+        caseDrawerLayer.addEventListener('click', (e) => {
+            if (e.target.id === 'case-drawer-layer') closeProjectDrawer();
+        });
+    }
+    if (drawerShotStrip) {
+        drawerShotStrip.addEventListener('mouseenter', () => { drawerShotHoverPaused = true; });
+        drawerShotStrip.addEventListener('mouseleave', () => { drawerShotHoverPaused = false; });
+    }
+
+    // Section 04: Internship Field Documentation Lightbox listeners
+    const internLbLayer = document.getElementById('intern-lightbox-layer');
+    const internLbClose = document.getElementById('intern-lb-close');
+    const internLbPrev = document.getElementById('intern-lb-prev');
+    const internLbNext = document.getElementById('intern-lb-next');
+    if (internLbClose) internLbClose.addEventListener('click', closeInternLightbox);
+    if (internLbPrev) internLbPrev.addEventListener('click', () => openInternLightbox(activeInternPhotoIdx - 1));
+    if (internLbNext) internLbNext.addEventListener('click', () => openInternLightbox(activeInternPhotoIdx + 1));
+    if (internLbLayer) {
+        internLbLayer.addEventListener('click', (e) => {
+            if (e.target.id === 'intern-lightbox-layer') closeInternLightbox();
+        });
+    }
+
+    // Section 05: Certifications Archive Drawer & Verification Modal listeners
+    const viewMoreCertsBtn = document.getElementById('view-more-certs-btn');
+    const certArchiveDrawerLayer = document.getElementById('cert-archive-drawer-layer');
+    const certDrawerCloseBtn = document.getElementById('cert-drawer-close');
+    const vaultModalLayer = document.getElementById('vault-modal-layer');
+    const vaultModalCloseBtn = document.getElementById('vault-modal-close');
+
+    if (viewMoreCertsBtn) viewMoreCertsBtn.addEventListener('click', openCertArchiveDrawer);
+    if (certDrawerCloseBtn) certDrawerCloseBtn.addEventListener('click', closeCertArchiveDrawer);
+    if (certArchiveDrawerLayer) {
+        certArchiveDrawerLayer.addEventListener('click', (e) => {
+            if (e.target.id === 'cert-archive-drawer-layer') closeCertArchiveDrawer();
+        });
+    }
+    if (vaultModalCloseBtn && vaultModalLayer) {
+        vaultModalCloseBtn.addEventListener('click', () => {
+            vaultModalLayer.classList.remove('is-open');
+            document.body.style.overflow = '';
+        });
+        vaultModalLayer.addEventListener('click', (e) => {
+            if (e.target.id === 'vault-modal-layer') {
+                vaultModalLayer.classList.remove('is-open');
+                document.body.style.overflow = '';
+            }
+        });
+    }
+
+    // Global Escape key handler for all drawers & modals
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        if (isDrawerOpen) closeProjectDrawer();
+        if (certArchiveDrawerLayer && certArchiveDrawerLayer.classList.contains('is-open')) closeCertArchiveDrawer();
+        if (internLbLayer && internLbLayer.classList.contains('is-open')) closeInternLightbox();
+        if (cvFullModalLayer && cvFullModalLayer.classList.contains('is-open')) closeFullResumeModal();
+        if (vaultModalLayer && vaultModalLayer.classList.contains('is-open')) {
+            vaultModalLayer.classList.remove('is-open');
+            document.body.style.overflow = '';
+        }
+    });
+
+    // Live Visitor Presence Counter (BroadcastChannel + LocalStorage fallback)
+    const VISITOR_STORAGE_KEY = 'edwx_active_visitors_v1';
+    const visitorTabId = `tab_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+    const presenceChannel = ('BroadcastChannel' in window) ? new BroadcastChannel('edwx_presence_channel') : null;
+
+    function readActiveVisitors() {
+        try {
+            const raw = localStorage.getItem(VISITOR_STORAGE_KEY);
+            const map = raw ? JSON.parse(raw) : {};
+            const now = Date.now();
+            const cleaned = {};
+            Object.keys(map).forEach(k => {
+                if (now - map[k] < 15000) cleaned[k] = map[k];
+            });
+            return cleaned;
+        } catch (err) {
+            return { [visitorTabId]: Date.now() };
+        }
+    }
+
+    function renderVisitorCount(count) {
+        const pill = document.getElementById('live-visitors-pill');
+        const countEl = document.getElementById('live-visitors-count');
+        if (!pill || !countEl) return;
+        const safeCount = Math.max(0, Number(count) || 0);
+        countEl.textContent = String(safeCount);
+        pill.classList.toggle('is-empty', safeCount === 0);
+    }
+
+    function heartbeatVisitor(isAlive = true) {
+        try {
+            const map = readActiveVisitors();
+            if (isAlive) {
+                map[visitorTabId] = Date.now();
+            } else {
+                delete map[visitorTabId];
+            }
+            localStorage.setItem(VISITOR_STORAGE_KEY, JSON.stringify(map));
+            const total = Object.keys(map).length;
+            renderVisitorCount(total);
+            if (presenceChannel) presenceChannel.postMessage({ type: 'sync', total });
+        } catch (err) {
+            renderVisitorCount(isAlive ? 1 : 0);
+        }
+    }
+
+    heartbeatVisitor(true);
+    const visitorHeartbeatTimer = setInterval(() => heartbeatVisitor(true), 5000);
+    window.addEventListener('storage', (e) => {
+        if (e.key === VISITOR_STORAGE_KEY) {
+            renderVisitorCount(Object.keys(readActiveVisitors()).length);
+        }
+    });
+
+    if (presenceChannel) {
+        presenceChannel.onmessage = () => {
+            const total = Object.keys(readActiveVisitors()).length;
+            renderVisitorCount(total);
+        };
+    }
+
+    window.addEventListener('pagehide', () => {
+        clearInterval(visitorHeartbeatTimer);
+        heartbeatVisitor(false);
+    });
+
+    // Background music toggle
+    const musicBtn = document.getElementById('ambient-music-btn');
+    const musicPlaySvg = document.getElementById('music-play-svg');
+    const musicPauseSvg = document.getElementById('music-pause-svg');
+    const backgroundMusic = document.getElementById('bgAudio');
+
+    function syncMusicButton() {
+        const isMusicPlaying = backgroundMusic && !backgroundMusic.paused && !backgroundMusic.ended;
+        if (musicBtn) {
+            musicBtn.classList.toggle('is-playing', isMusicPlaying);
+            musicBtn.setAttribute('aria-pressed', String(isMusicPlaying));
+            if (musicPlaySvg) musicPlaySvg.style.display = isMusicPlaying ? 'none' : 'block';
+            if (musicPauseSvg) musicPauseSvg.style.display = isMusicPlaying ? 'block' : 'none';
+        }
+    }
+
+    if (musicBtn && backgroundMusic) {
+        backgroundMusic.addEventListener('play', syncMusicButton);
+        backgroundMusic.addEventListener('pause', syncMusicButton);
+        musicBtn.addEventListener('click', async () => {
+            if (!backgroundMusic.paused) {
+                backgroundMusic.pause();
+                return;
+            }
+
+            try {
+                await backgroundMusic.play();
+            } catch (error) {
+                syncMusicButton();
+                if (error.name === 'AbortError' && backgroundMusic.paused) return;
+                console.error('Background music playback failed.', error);
+                triggerToast('BACKGROUND MUSIC FAILED TO PLAY');
+            }
+        });
+    }
+
+    const RESUME_DIRECT_URL = 'assets/project/resume/resume.pdf';
+    const cvHalfDownloadLink = document.getElementById('cv-half-download-link');
+    if (cvHalfDownloadLink) {
+        cvHalfDownloadLink.href = RESUME_DIRECT_URL;
+    }
+
     const cvFullModalLayer = document.getElementById('cv-full-modal-layer');
-    function openFullResumeModal() {
-        if (!cvFullModalLayer) return;
-        cvFullModalLayer.classList.add('is-open');
-        document.body.style.overflow = 'hidden';
+    function openDirectResumeLink() {
+        window.open(RESUME_DIRECT_URL, '_blank', 'noopener,noreferrer');
     }
     function closeFullResumeModal() {
         if (!cvFullModalLayer) return;
         cvFullModalLayer.classList.remove('is-open');
         document.body.style.overflow = '';
     }
+    function printResumeDocument() {
+        const frame = document.getElementById('cv-modal-pdf-iframe');
+        if (frame && frame.contentWindow) {
+            frame.contentWindow.focus();
+            frame.contentWindow.print();
+        } else {
+            window.print();
+        }
+    }
+
     const cvOpenBtn = document.getElementById('cv-open-full-modal-btn');
     const cvOpenTopBtn = document.getElementById('cv-open-full-modal-top');
     const cvCloseBtn = document.getElementById('cv-full-modal-close');
-    if (cvOpenBtn) cvOpenBtn.addEventListener('click', openFullResumeModal);
-    if (cvOpenTopBtn) cvOpenTopBtn.addEventListener('click', openFullResumeModal);
+    const cvModalPrintBtn = document.getElementById('cv-modal-print-btn');
+
+    if (cvOpenBtn) cvOpenBtn.addEventListener('click', openDirectResumeLink);
+    if (cvOpenTopBtn) cvOpenTopBtn.addEventListener('click', openDirectResumeLink);
     if (cvCloseBtn) cvCloseBtn.addEventListener('click', closeFullResumeModal);
+    if (cvModalPrintBtn) cvModalPrintBtn.addEventListener('click', printResumeDocument);
     if (cvFullModalLayer) {
         cvFullModalLayer.addEventListener('click', (e) => {
             if (e.target.id === 'cv-full-modal-layer') closeFullResumeModal();
@@ -1866,87 +2000,54 @@ window.addEventListener('DOMContentLoaded', () => {
     }
 
     // Email Copy Triggers
-    const heroCopyEmailBtn = document.getElementById('hero-copy-email-btn');
-    if (heroCopyEmailBtn) heroCopyEmailBtn.addEventListener('click', copyEmailAddress);
     document.getElementById('contact-email-banner').addEventListener('click', copyEmailAddress);
 
+    // ==================================================================
+    // PALATANDAAN: WEB3FORMS API HANDLER (ILAGAY ANG ACCESS KEY DITO)
+    // ==================================================================
+    const WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY_HERE';
+
     // Dispatch Form
-    document.getElementById('dispatch-form').addEventListener('submit', (e) => {
+    document.getElementById('dispatch-form').addEventListener('submit', async (e) => {
         e.preventDefault();
         const statusEl = document.getElementById('dispatch-status');
+        const hiddenKeyInput = document.getElementById('web3forms-access-key');
+        if (hiddenKeyInput && WEB3FORMS_ACCESS_KEY !== 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
+            hiddenKeyInput.value = WEB3FORMS_ACCESS_KEY;
+        }
+
+        const activeKey = hiddenKeyInput ? hiddenKeyInput.value.trim() : WEB3FORMS_ACCESS_KEY;
         statusEl.textContent = 'SIGNAL: TRANSMITTING...';
-        setTimeout(() => {
-            statusEl.textContent = 'SIGNAL: DELIVERED — REPLY WITHIN 24H.';
-            triggerToast('DISPATCH TRANSMITTED');
-            e.target.reset();
-        }, 500);
-    });
 
-    // Drawer & Modal Closers
-    const drawerCloseBtn = document.getElementById('drawer-close');
-    const caseDrawerLayer = document.getElementById('case-drawer-layer');
-    if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeProjectDrawer);
-    if (caseDrawerLayer) {
-        caseDrawerLayer.addEventListener('click', (e) => {
-            if (e.target.id === 'case-drawer-layer') closeProjectDrawer();
-        });
-    }
-    const drawerSheetEl = document.querySelector('#case-drawer-layer .drawer-sheet');
-    if (drawerSheetEl) {
-        drawerSheetEl.addEventListener('mouseenter', () => { drawerShotHoverPaused = true; });
-        drawerSheetEl.addEventListener('mouseleave', () => { drawerShotHoverPaused = false; });
-    }
+        // Kung hindi pa napapalitan ang placeholder key, mananatili ang local simulation preview
+        if (!activeKey || activeKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
+            setTimeout(() => {
+                statusEl.textContent = 'SIGNAL: DELIVERED — REPLY WITHIN 24H.';
+                triggerToast('YOUR MESSAGE HAS BEED SENDED!');
+                e.target.reset();
+            }, 500);
+            return;
+        }
 
-    const vaultLayer = document.getElementById('vault-modal-layer');
-    document.getElementById('vault-modal-close').addEventListener('click', () => vaultLayer.classList.remove('is-open'));
-    vaultLayer.addEventListener('click', (e) => {
-        if (e.target.id === 'vault-modal-layer') vaultLayer.classList.remove('is-open');
-    });
+        try {
+            const formData = new FormData(e.target);
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData
+            });
+            const result = await response.json();
 
-    const certArchiveLayer = document.getElementById('cert-archive-drawer-layer');
-    const viewMoreCertsBtn = document.getElementById('view-more-certs-btn');
-    const certDrawerCloseBtn = document.getElementById('cert-drawer-close');
-    if (viewMoreCertsBtn) viewMoreCertsBtn.addEventListener('click', openCertArchiveDrawer);
-    if (certDrawerCloseBtn) certDrawerCloseBtn.addEventListener('click', closeCertArchiveDrawer);
-    if (certArchiveLayer) {
-        certArchiveLayer.addEventListener('click', (e) => {
-            if (e.target.id === 'cert-archive-drawer-layer') closeCertArchiveDrawer();
-        });
-    }
-
-    const internLbLayer = document.getElementById('intern-lightbox-layer');
-    document.getElementById('intern-lb-close').addEventListener('click', closeInternLightbox);
-    document.getElementById('intern-lb-prev').addEventListener('click', () => openInternLightbox(activeInternPhotoIdx - 1));
-    document.getElementById('intern-lb-next').addEventListener('click', () => openInternLightbox(activeInternPhotoIdx + 1));
-    internLbLayer.addEventListener('click', (e) => {
-        if (e.target.id === 'intern-lightbox-layer') closeInternLightbox();
-    });
-
-    window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-            if (vaultLayer.classList.contains('is-open')) {
-                vaultLayer.classList.remove('is-open');
-                return;
+            if (result.success) {
+                statusEl.textContent = 'SIGNAL: DELIVERED — REPLY WITHIN 24H.';
+                triggerToast('YOUR MESSAGE HAS BEED SENDED!');
+                e.target.reset();
+            } else {
+                statusEl.textContent = 'SIGNAL: ERROR — CHECK ACCESS KEY.';
+                triggerToast('SUBMISSION FAILED');
             }
-            if (certArchiveLayer && certArchiveLayer.classList.contains('is-open')) {
-                closeCertArchiveDrawer();
-                return;
-            }
-            if (isDrawerOpen) closeProjectDrawer();
-            if (cvFullModalLayer.classList.contains('is-open')) closeFullResumeModal();
-            if (internLbLayer.classList.contains('is-open')) closeInternLightbox();
-        } else if (isDrawerOpen) {
-            if (e.key === 'ArrowLeft') {
-                setDrawerScreenshot(activeDrawerShotIdx - 1);
-                startDrawerShotAutoCycle();
-            }
-            if (e.key === 'ArrowRight') {
-                setDrawerScreenshot(activeDrawerShotIdx + 1);
-                startDrawerShotAutoCycle();
-            }
-        } else if (internLbLayer.classList.contains('is-open')) {
-            if (e.key === 'ArrowLeft') openInternLightbox(activeInternPhotoIdx - 1);
-            if (e.key === 'ArrowRight') openInternLightbox(activeInternPhotoIdx + 1);
+        } catch (err) {
+            statusEl.textContent = 'SIGNAL: NETWORK ERROR — TRY AGAIN.';
+            triggerToast('NETWORK ERROR');
         }
     });
 
@@ -1985,151 +2086,217 @@ window.addEventListener('DOMContentLoaded', () => {
                 selector: '#hero-section .font-editorial-italic',
                 text: "Hi! I'm Edrick — welcome to my portfolio.",
                 offsetX: 0.65,
-                offsetY: 0.78,
-                scroll: false
+                offsetY: 0.78
             },
             {
                 selector: '#hero-section .btn-solid-ink',
-                text: 'Explore Archive — browse my selected engineering works.',
+                text: 'Explore projects — browse my sample works.',
                 offsetX: 0.55,
-                offsetY: 0.85,
-                scroll: false
+                offsetY: 0.85
             },
             {
                 selector: '#hero-section .btn-outline-ink',
-                text: "Let's Talk — jump directly to my contact dispatch.",
+                text: "Let's Talk — jump directly to my contact form.",
                 offsetX: 0.55,
-                offsetY: 0.85,
-                scroll: false
+                offsetY: 0.85
             },
             {
-                selector: '#about h3',
-                text: 'Bridging structural rigor with tactile visual craft.',
-                offsetX: 0.45,
-                offsetY: 0.78,
-                scroll: true
+                selector: '#about .about-split > div:last-child > p:first-of-type',
+                text: "I'm a developer who cares about clean, thoughtful details.",
+                offsetX: 0.42,
+                offsetY: 0.55
             },
             {
                 selector: '#metric-experience',
-                text: '08+ years building production web & spatial interfaces.',
+                text: 'Generative Tools — AI workflows I use daily to build & iterate.',
                 offsetX: 0.5,
-                offsetY: 0.78,
-                scroll: true
+                offsetY: 0.7
             },
             {
                 selector: '#metric-systems',
-                text: '42+ shipped design systems, platforms & tools.',
+                text: 'Based in the Philippines.',
                 offsetX: 0.5,
-                offsetY: 0.78,
-                scroll: false
-            },
-            {
-                selector: '#metric-a11y',
-                text: '99.9% accessibility & sub-16ms performance standard.',
-                offsetX: 0.5,
-                offsetY: 0.78,
-                scroll: false
+                offsetY: 0.7
             },
             {
                 selector: '#about-hobbies-copy',
-                text: 'Outside of engineering: 35mm film, pour-over & keyboards.',
-                offsetX: 0.48,
-                offsetY: 0.72,
-                scroll: true
+                text: 'Beside of Programming, I do drawing, family, movies & nature trips!',
+                offsetX: 0.45,
+                offsetY: 0.55
             },
             {
                 selector: '.bottom-pill-dock .dock-av',
-                text: 'AV — click anytime to return to the top.',
+                text: 'EDWX — click anytime to return to the top.',
                 offsetX: 0.5,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
             },
             {
                 selector: '.bottom-pill-dock [data-section-link="about"]',
                 text: 'About — my background, portrait & story.',
                 offsetX: 0.5,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
             },
             {
                 selector: '.bottom-pill-dock [data-section-link="stack"]',
-                text: 'Stack — explore my 20 core technologies.',
+                text: 'Stack — explore what apps I use.',
                 offsetX: 0.5,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
             },
             {
                 selector: '.bottom-pill-dock [data-section-link="work"]',
-                text: 'Work — interactive case studies & previews.',
+                text: 'Works — Here are all my sample works.',
                 offsetX: 0.5,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
             },
             {
                 selector: '.bottom-pill-dock [data-section-link="resume"]',
-                text: 'CV — view or download my full curriculum vitae.',
+                text: 'Resume — where you can view or download my resume.',
                 offsetX: 0.5,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
+            },
+            {
+                selector: '.bottom-pill-dock [data-section-link="contact"]',
+                text: 'Contact — send a direct message or collaborate with me.',
+                offsetX: 0.5,
+                offsetY: 0.25,
+                placeAbove: true
             },
             {
                 selector: '#dock-apps-trigger',
-                text: 'Apps [20] — scatter & pulse the floating tech nodes!',
+                text: 'Apps — make scatter & pulse the floating tech nodes!',
                 offsetX: 0.45,
                 offsetY: 0.25,
-                placeAbove: true,
-                scroll: false
+                placeAbove: true
             }
         ];
 
         let activeTourStop = null;
         let tourActive = false;
+        let cursorPos = { x: window.innerWidth * 0.35, y: window.innerHeight * 0.35 };
+        let cursorVel = { x: 0, y: 0 };
+        let cursorTarget = { x: cursorPos.x, y: cursorPos.y };
+        let arcStart = { x: cursorPos.x, y: cursorPos.y };
+        let arcControl = { x: cursorPos.x, y: cursorPos.y };
+        let arcProgress = 1;
+        let arcSpeed = 0.024;
+        let cursorInitialized = false;
+        let lastTickTime = performance.now();
 
-        function syncGuidePosition(instant = false) {
-            if (!tourActive || !activeTourStop) return;
+        function beginNaturalArcTo(newX, newY) {
+            arcStart.x = cursorPos.x;
+            arcStart.y = cursorPos.y;
+            const dx = newX - arcStart.x;
+            const dy = newY - arcStart.y;
+            const dist = Math.hypot(dx, dy);
+
+            if (dist < 18) {
+                arcProgress = 1;
+                return;
+            }
+
+            // Perpendicular organic hand-curve offset scaled by travel distance
+            const perpX = -dy / dist;
+            const perpY = dx / dist;
+            const curveBend = Math.min(85, dist * 0.18) * (dy >= 0 ? 1 : -0.85);
+
+            arcControl.x = arcStart.x + dx * 0.48 + perpX * curveBend;
+            arcControl.y = arcStart.y + dy * 0.48 + perpY * curveBend;
+            arcProgress = 0;
+            // Longer cross-section glides (e.g., Hero -> About -> Bottom Dock) take a slightly longer, fluid arc
+            arcSpeed = dist > 260 ? 0.016 : 0.025;
+        }
+
+        function computeGuideTarget(isNewStop = false) {
+            if (!tourActive || !activeTourStop) return false;
             const el = document.querySelector(activeTourStop.selector);
-            if (!el) return;
+            if (!el) return false;
             const rect = el.getBoundingClientRect();
-            if (rect.width === 0 && rect.height === 0) return;
+            if (rect.width === 0 && rect.height === 0) return false;
 
             const bubbleWidth = 255;
             const isPointingDown = Boolean(activeTourStop.placeAbove);
             guideCursor.classList.toggle('is-pointing-down', isPointingDown);
+
+            const inViewport = rect.bottom > -24 && rect.top < window.innerHeight + 24;
+            if (!inViewport) {
+                guideCursor.classList.remove('is-visible');
+                return false;
+            }
 
             let targetX = rect.left + rect.width * (activeTourStop.offsetX ?? 0.5);
             let targetY = isPointingDown
                 ? rect.top - 10
                 : rect.top + rect.height * (activeTourStop.offsetY ?? 0.75);
 
-            targetX = Math.max(20, Math.min(window.innerWidth - bubbleWidth - 24, targetX));
+            const clampedX = Math.max(20, Math.min(window.innerWidth - bubbleWidth - 24, targetX));
+            const clampedY = Math.max(24, Math.min(window.innerHeight - 24, targetY));
 
-            if (instant) {
-                guideCursor.style.transition = 'opacity 0.35s var(--ease-out)';
-            } else {
-                guideCursor.style.transition = '';
+            if (isNewStop && cursorInitialized) {
+                beginNaturalArcTo(clampedX, clampedY);
             }
 
-            guideCursor.style.transform = `translate3d(${targetX.toFixed(1)}px, ${targetY.toFixed(1)}px, 0)`;
+            cursorTarget.x = clampedX;
+            cursorTarget.y = clampedY;
+            guideCursor.classList.add('is-visible');
+            return true;
         }
 
-        window.addEventListener('scroll', () => {
-            if (tourActive) syncGuidePosition(true);
-        }, { passive: true });
+        function tickGuideCursor(now) {
+            const dt = Math.min(0.05, (now - lastTickTime) / 1000);
+            lastTickTime = now;
 
-        window.addEventListener('resize', () => {
-            if (tourActive) syncGuidePosition(true);
-        }, { passive: true });
+            if (tourActive && computeGuideTarget(false)) {
+                if (!cursorInitialized) {
+                    cursorPos.x = cursorTarget.x;
+                    cursorPos.y = cursorTarget.y;
+                    cursorInitialized = true;
+                } else {
+                    let goalX = cursorTarget.x;
+                    let goalY = cursorTarget.y;
+
+                    // Follow quadratic Bezier curve with smooth ease-in-out during long transitions
+                    if (arcProgress < 1) {
+                        arcProgress = Math.min(1, arcProgress + arcSpeed * (dt * 60));
+                        const t = arcProgress < 0.5
+                            ? 2 * arcProgress * arcProgress
+                            : 1 - Math.pow(-2 * arcProgress + 2, 2) / 2;
+                        const invT = 1 - t;
+                        goalX = invT * invT * arcStart.x + 2 * invT * t * arcControl.x + t * t * cursorTarget.x;
+                        goalY = invT * invT * arcStart.y + 2 * invT * t * arcControl.y + t * t * cursorTarget.y;
+                    }
+
+                    // Critically-damped spring physics for silky, natural hand deceleration
+                    const stiffness = 95;
+                    const damping = 18.5;
+                    const ax = (goalX - cursorPos.x) * stiffness - cursorVel.x * damping;
+                    const ay = (goalY - cursorPos.y) * stiffness - cursorVel.y * damping;
+
+                    cursorVel.x += ax * dt;
+                    cursorVel.y += ay * dt;
+                    cursorPos.x += cursorVel.x * dt;
+                    cursorPos.y += cursorVel.y * dt;
+
+                    // Subtle, natural human wrist micro-drift when resting on a point
+                    const idleSwayX = Math.sin(now * 0.0022) * 1.4;
+                    const idleSwayY = Math.cos(now * 0.0018) * 1.4;
+                    const tiltDeg = Math.max(-7, Math.min(7, cursorVel.x * 0.012));
+
+                    guideCursor.style.transform = `translate3d(${(cursorPos.x + idleSwayX).toFixed(1)}px, ${(cursorPos.y + idleSwayY).toFixed(1)}px, 0) rotate(${tiltDeg.toFixed(2)}deg)`;
+                }
+            }
+            requestAnimationFrame(tickGuideCursor);
+        }
+        requestAnimationFrame(tickGuideCursor);
 
         function moveGuideToStop(stop) {
             activeTourStop = stop;
             guideTextEl.textContent = stop.text;
-            syncGuidePosition(false);
-            guideCursor.classList.add('is-visible');
+            computeGuideTarget(true);
         }
 
         let stepIdx = 0;
@@ -2139,7 +2306,6 @@ window.addEventListener('DOMContentLoaded', () => {
             if (stepIdx >= oneTimeStops.length) {
                 tourActive = false;
                 activeTourStop = null;
-                guideCursor.style.transition = '';
                 guideCursor.classList.remove('is-visible');
                 return;
             }
@@ -2152,7 +2318,6 @@ window.addEventListener('DOMContentLoaded', () => {
             setTimeout(runOneTimeTourStep, stepIntervalMs);
         }
 
-        // Start the single playthrough shortly after initial load/refresh
         setTimeout(runOneTimeTourStep, 800);
     }
 });
