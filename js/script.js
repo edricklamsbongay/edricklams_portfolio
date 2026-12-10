@@ -171,11 +171,13 @@ const PROJECTS = [
                 fallback: 'https://placehold.co/800x500/141418/fafafa?text=02+%2F%2F+RESERVATION+FLOW',
                 label: 'Reservation Flow'
             },
+            /*
             {
                 src: 'assets/thumbnail-proj/project4-shot3.jpg',
                 fallback: 'https://placehold.co/800x500/09090b/fafafa?text=03+%2F%2F+ADMIN+BORROW+LEDGER',
                 label: 'Admin Borrow Ledger'
-            }
+            } 
+            */
         ],
         metrics: [
             { label: 'EDGE TTFB', value: '16 ms' },
@@ -1959,7 +1961,7 @@ window.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    const RESUME_DIRECT_URL = 'assets/project/resume/resume.pdf';
+    const RESUME_DIRECT_URL = 'https://drive.google.com/drive/folders/1nTDTTbiuqwAmFPrOIkVeZLXoouWrAOgk';
     const cvHalfDownloadLink = document.getElementById('cv-half-download-link');
     if (cvHalfDownloadLink) {
         cvHalfDownloadLink.href = RESUME_DIRECT_URL;
