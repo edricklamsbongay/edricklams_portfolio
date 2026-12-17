@@ -240,6 +240,8 @@ const CAREER_LEDGER = [
             'Creating and designing a sets of visual graphic poster about ISMS Awareness Campaign.',
             'Troubleshooting, fixing pc’s, restore point, checking for updates, clearing files, etc.',
             'Migration, Enhancing and Designing a Website.'
+            'Monitoring and maintaining servers, storage, and network systems.'
+            'Troubleshooting and configuring data center equipment.'
         ],
         photos: [
             {
